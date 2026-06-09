@@ -103,7 +103,7 @@ svg{display:block}
 
 /* ============ Border radius — mobile collapse to 8px ============ */
 @media (max-width:600px){
-  .s04-card,.s05-diagram,.s05-benefits,.s06-pod,.s06-benefit,.s07-map-panel,.s08-chart,.s08-growth-item,.s09-quad,.s09-outcomes,.s09-cat-icon,.s10-bars,.s11-figure,.s12-cell,.s12-row-head,.s13-phase,.s14-card,.s15-pain-block,.s15-gain-block,.s16-table,.s17-stage,.s17-foot,.s19-callout,.s11-card{border-radius:8px}
+  .s04-card,.s05-diagram,.s05-benefits,.s06-pod,.s06-benefit,.s07-map-panel,.s08-chart,.s09-quad,.s09-outcomes,.s09-cat-icon,.s10-bars,.s11-figure,.s12-cell,.s12-row-head,.s13-phase,.s14-card,.s15-pain-block,.s15-gain-block,.s16-table,.s17-stage,.s17-foot,.s19-callout,.s11-card{border-radius:8px}
 }
 @media (max-width:360px){
   .h-section{font-size:21px}
@@ -120,17 +120,17 @@ section + section{border-top:1px solid var(--line)}
 .slide-01{background:radial-gradient(ellipse 80% 60% at 80% 20%,rgba(24,119,242,.10),transparent 60%),radial-gradient(ellipse 60% 50% at 15% 90%,rgba(0,184,204,.06),transparent 60%),#fff;overflow:hidden}
 .s01-grid{position:absolute;inset:0;pointer-events:none;background-image:linear-gradient(to right,rgba(10,14,26,.035) 1px,transparent 1px),linear-gradient(to bottom,rgba(10,14,26,.035) 1px,transparent 1px);background-size:80px 80px;mask-image:radial-gradient(ellipse 80% 60% at 50% 40%,#000,transparent 70%)}
 .s01-arch{position:absolute;right:-4%;top:6%;width:50%;height:82%;opacity:.18;pointer-events:none}
-.s01-inner{width:100%;max-width:var(--container);margin:0 auto;padding:96px var(--gutter) 48px;position:relative;z-index:2;display:flex;flex-direction:column;justify-content:center}
+.s01-inner{width:100%;max-width:var(--container);margin:0 auto;flex-shrink:0;align-self:stretch;padding:96px 64px 48px;position:relative;z-index:2;display:flex;flex-direction:column;justify-content:center}
 .s01-meta{font-family:var(--mono);font-size:14px;letter-spacing:.18em;text-transform:uppercase;color:var(--bw-blue);margin-bottom:32px;display:inline-flex;align-items:center;gap:14px}
 .s01-meta::before{content:"";width:36px;height:1px;background:currentColor}
 .s01-title{font-family:var(--display);font-weight:400;font-size:clamp(44px,6.4vw,96px);line-height:1.02;letter-spacing:-.035em;color:var(--ink);max-width:22ch;font-variation-settings:"opsz" 144,"SOFT" 100;margin-bottom:48px}
 .s01-title .accent{color:var(--bw-blue);position:relative;display:inline-block}
 .s01-title .accent::after{content:"";position:absolute;left:0;right:0;bottom:.06em;height:.16em;background:var(--bw-light);z-index:-1}
-.s01-sig{display:flex;align-items:center;gap:24px;border-top:1px solid var(--line);padding-top:28px;max-width:600px}
-.s01-sig-mark{font-family:var(--sans);font-weight:600;font-size:28px;letter-spacing:-.025em;color:var(--bw-blue);font-variation-settings:"opsz" 96}
-.s01-sig-meta{display:flex;flex-direction:column;gap:4px;font-family:var(--mono);font-size:14px;letter-spacing:.12em;text-transform:uppercase;color:var(--gray);line-height:1.4}
+.s01-sig{display:flex;align-items:center;gap:28px;border-top:1px solid var(--line);padding-top:28px;max-width:760px}
+.s01-sig-mark{font-family:var(--sans);font-weight:600;font-size:38px;letter-spacing:-.025em;color:var(--bw-blue);font-variation-settings:"opsz" 96}
+.s01-sig-meta{display:flex;flex-direction:column;gap:5px;font-family:var(--mono);font-size:17px;letter-spacing:.1em;text-transform:uppercase;color:var(--gray);line-height:1.4}
 .s01-sig-meta strong{color:var(--ink);font-weight:600;letter-spacing:.06em}
-.s01-stats{margin-top:48px;display:grid;grid-template-columns:repeat(4,1fr);gap:0;border-top:1px solid var(--line);padding-top:28px;max-width:980px}
+.s01-stats{margin-top:48px;display:grid;grid-template-columns:repeat(5,1fr);gap:0;border-top:1px solid var(--line);padding-top:28px;max-width:1240px}
 .s01-stat{padding:0 20px;position:relative}
 .s01-stat:first-child{padding-left:0}.s01-stat:last-child{padding-right:0}
 .s01-stat:not(:last-child)::after{content:"";position:absolute;right:0;top:6px;bottom:6px;width:1px;background:var(--line)}
@@ -140,6 +140,7 @@ section + section{border-top:1px solid var(--line)}
 @media (max-width:768px){.s01-stat-num{font-size:30px}}
 @media (max-width:360px){.s01-stat-num{font-size:26px}}
 .s01-stat-label{font-family:var(--mono);font-size:14px;letter-spacing:.12em;text-transform:uppercase;color:var(--gray);line-height:1.3}
+.s01-stat-investors{margin-top:8px;font-family:var(--mono);font-size:12px;letter-spacing:.01em;color:var(--ink-3);line-height:1.45}
 @media (max-width:780px){
   .s01-stats{grid-template-columns:repeat(2,1fr);gap:24px 0;padding-top:20px}
   .s01-stat{padding:14px 14px 14px 0}
@@ -207,13 +208,13 @@ section + section{border-top:1px solid var(--line)}
 .s04-badge{margin:0 auto 8px;border-radius:14px;overflow:hidden;box-shadow:0 12px 28px -18px rgba(0,48,135,.32);aspect-ratio:16/9;background:var(--bg-2);max-width:70%}
 .s04-badge svg,.s04-badge img{display:block;width:100%;height:100%;object-fit:cover;object-position:center}
 .s04-card-title{font-size:clamp(22px,2.2vw,30px)!important}
-.s04-card-source{font-size:20px!important;letter-spacing:.04em}
+.s04-card-source{font-size:18px!important;letter-spacing:-.015em!important;white-space:nowrap}
 .s04-card-list li{font-size:20px!important;line-height:1.45}
 .s04-card.feature .s04-card-eyebrow{color:var(--bw-blue)}
 .s04-card-title{font-family:var(--display);font-weight:500;font-size:clamp(24px,2.4vw,32px);line-height:1.2;letter-spacing:-.02em;color:var(--ink);font-variation-settings:"opsz" 96;position:relative;z-index:1}
 .s04-card.feature .s04-card-title{color:var(--bw-navy)}
 .s04-card-source{font-family:var(--mono);font-size:14px;color:var(--gray);letter-spacing:.08em;text-transform:uppercase;position:relative;z-index:1}
-.s04-card.feature .s04-card-source{color:var(--ink-3)}
+.s04-card.feature .s04-card-source{color:var(--gray)}
 .s04-card-list{list-style:none;display:flex;flex-direction:column;gap:10px;position:relative;z-index:1}
 .s04-card-list li{display:grid;grid-template-columns:18px 1fr;gap:12px;font-size:14px;line-height:1.55;color:var(--ink-2)}
 .s04-card.feature .s04-card-list li{color:var(--ink-2)}
@@ -484,6 +485,13 @@ section + section{border-top:1px solid var(--line)}
   line-height:1.45;
   color:var(--ink-3);
 }
+.s05-detail{margin:28px auto 0;width:min(100%,1260px);display:grid;grid-template-columns:1fr 1fr;gap:20px}
+.s05-detail-card{border:1px solid var(--line);border-radius:14px;background:#fff;overflow:hidden;box-shadow:0 12px 30px -24px rgba(0,48,135,.3)}
+.s05-detail-title{padding:14px 20px;text-align:center;font-family:var(--sans);font-weight:500;font-size:clamp(16px,1.55vw,21px);line-height:1.1;color:#fff;background:linear-gradient(180deg,var(--bw-blue),var(--bw-navy));letter-spacing:-.015em}
+.s05-detail-list{list-style:none;margin:0;padding:20px 28px;display:flex;flex-direction:column;gap:13px}
+.s05-detail-list li{position:relative;padding-left:22px;font-size:clamp(15px,1.2vw,18px);line-height:1.4;color:var(--ink-2)}
+.s05-detail-list li::before{content:"";position:absolute;left:0;top:9px;width:6px;height:6px;border-radius:50%;background:var(--bw-blue)}
+@media (max-width:760px){.s05-detail{grid-template-columns:1fr}}
 @media (max-width:760px){
   .s05-network{grid-template-columns:1fr;gap:14px}
   .s05-lane{display:none}
@@ -700,7 +708,7 @@ section + section{border-top:1px solid var(--line)}
 .s07-map-stage{
   position:relative;
   width:100%;
-  height:clamp(430px,38vw,560px);
+  aspect-ratio:1672 / 941;
   isolation:isolate;
   overflow:hidden;
   background:#fff;
@@ -722,7 +730,7 @@ section + section{border-top:1px solid var(--line)}
   color:var(--bw-navy);
   font-family:var(--sans);
   font-weight:600;
-  font-size:clamp(14px,1.35vw,20px);
+  font-size:clamp(18px,1.9vw,30px);
   line-height:1.05;
   letter-spacing:-.02em;
   text-shadow:0 1px 4px rgba(255,255,255,.85);
@@ -731,10 +739,20 @@ section + section{border-top:1px solid var(--line)}
 }
 .s07-region .amount{
   display:block;
-  margin-top:5px;
+  margin-top:6px;
+  font-size:clamp(19px,2vw,32px);
   color:var(--bw-blue);
   font-weight:700;
 }
+.s07-region .amount .cur{
+  font-size:.58em;
+  font-weight:600;
+  color:var(--gray);
+  letter-spacing:.01em;
+}
+.s07-region .amount .num{position:relative;display:inline-block}
+.s07-region .amount .num .ghost{visibility:hidden}
+.s07-region .amount .num .counter{position:absolute;right:0;top:0;text-align:right;white-space:nowrap;font-variant-numeric:tabular-nums}
 .s07-footnote{
   margin:0;
   border-top:1px solid var(--line-2);
@@ -750,9 +768,8 @@ section + section{border-top:1px solid var(--line)}
 .s07-footnote-num{font-family:var(--mono);color:var(--bw-navy);font-size:14px;padding-top:1px}
 .s07-source{font-family:var(--mono);font-size:14px;letter-spacing:.04em;color:var(--gray);margin-top:4px}
 @media (max-width:760px){
-  .s07-map-stage{height:520px}
   .s07-region{font-size:14px}
-  .s07-map-img{object-fit:cover;opacity:.75}
+  .s07-map-img{opacity:.75}
 }
 
 /* ============ SLIDE 08 — BAR CHART ============ */
@@ -770,7 +787,7 @@ section + section{border-top:1px solid var(--line)}
   line-height:1.2;
   letter-spacing:-.015em;
   color:var(--bw-navy);
-  margin-bottom:18px;
+  margin-bottom:0;
 }
 .s08-chart-title sup{
   font-family:var(--mono);
@@ -780,9 +797,12 @@ section + section{border-top:1px solid var(--line)}
   vertical-align:super;
   margin-left:2px;
 }
-.s08-chart-grid{display:grid;grid-template-columns:1fr 260px;gap:32px;align-items:stretch;position:relative}
-.s08-bars-wrap{display:flex;flex-direction:column;min-height:0}
-.s08-bars{display:grid;grid-template-columns:repeat(15,1fr);gap:6px;flex:1;min-height:300px;align-items:stretch;position:relative;padding-bottom:30px;padding-top:24px;border-bottom:1px solid var(--line)}
+.s08-chart-grid{display:grid;grid-template-columns:1fr 260px;grid-template-rows:auto 1fr;column-gap:32px;row-gap:36px;align-items:stretch;position:relative}
+.s08-chart-title{grid-column:1;grid-row:1;align-self:end}
+.s08-growth-title{grid-column:2;grid-row:1;align-self:end;margin-bottom:0}
+.s08-bars-wrap{grid-column:1;grid-row:2;display:flex;flex-direction:column;min-height:0}
+.s08-growth{grid-column:2;grid-row:2}
+.s08-bars{display:grid;grid-template-columns:repeat(15,1fr);gap:6px;flex:1;min-height:540px;align-items:stretch;position:relative;padding-bottom:30px;padding-top:30px;border-bottom:1px solid var(--line)}
 .s08-bar{display:flex;flex-direction:column;align-items:center;justify-content:flex-end;gap:6px;position:relative;height:100%}
 .s08-bar-stack{width:100%;display:flex;flex-direction:column;position:relative;transition:height .8s var(--ease)}
 .s08-bar-base{
@@ -814,35 +834,25 @@ section + section{border-top:1px solid var(--line)}
   overflow:hidden;
 }
 .s08-bar-cap-val,.s08-bar-base-val{line-height:1}
-.s08-bar-cap-val.tiny,.s08-bar-base-val.tiny{display:none}
-.s08-bar-val{position:absolute;top:-22px;left:50%;transform:translateX(-50%);font-family:var(--mono);font-size:14px;font-weight:600;color:var(--bw-navy);white-space:nowrap}
+.s08-bar-base-val.tiny{display:none}
+.s08-bar-val{position:absolute;top:-29px;left:50%;transform:translateX(-50%);font-family:var(--mono);font-size:16px;font-weight:600;color:var(--bw-navy);white-space:nowrap}
 .s08-bar-label{position:absolute;bottom:-22px;left:50%;transform:translateX(-50%);font-family:var(--mono);font-size:14px;color:var(--gray);letter-spacing:.02em;white-space:nowrap}
 .s08-legend{display:flex;gap:18px;flex-wrap:wrap;margin-top:18px;font-family:var(--mono);font-size:14px;color:var(--ink-3);justify-content:center}
 .s08-legend-item{display:flex;align-items:center;gap:8px}
 .s08-legend-dot{width:12px;height:12px;border-radius:3px}
 .s08-legend-dot.base{background:#DBE9FF}
 .s08-legend-dot.cap{background:linear-gradient(180deg,var(--bw-mid),var(--bw-blue))}
-.s08-growth{display:flex;flex-direction:column;gap:12px}
-.s08-growth-title{font-family:var(--mono);font-size:14px;letter-spacing:.18em;text-transform:uppercase;color:var(--bw-blue);margin-bottom:4px}
-.s08-growth-item{
-  display:flex;
-  flex-direction:column;
-  align-items:center;
-  justify-content:center;
-  gap:6px;
-  padding:14px 16px;
-  border:1px solid var(--line);
-  border-radius:14px;
-  background:#fff;
-  transition:transform .3s var(--ease),border-color .3s var(--ease),box-shadow .3s var(--ease);
-}
-.s08-growth-item:hover{transform:translateY(-2px);border-color:rgba(24,119,242,.4);box-shadow:0 10px 24px -16px rgba(0,48,135,.28)}
-.s08-growth-item.peak{
-  border-color:var(--bw-blue);
-  background:linear-gradient(160deg,var(--bw-light),#fff);
-  box-shadow:0 12px 28px -16px rgba(0,48,135,.35);
-}
-.s08-growth-pct{
+.s08-growth{display:flex;flex-direction:column;min-height:0}
+.s08-growth-title{font-family:var(--mono);font-size:14px;letter-spacing:.18em;text-transform:uppercase;color:var(--bw-blue);margin-bottom:0;text-align:center}
+.s08-growth-plot{position:relative;flex:1;min-height:540px;padding-top:24px;padding-bottom:30px;border-bottom:1px solid transparent}
+.s08-growth-legendspace{height:18px;margin-top:18px;visibility:hidden}
+.s08-growth-num{
+  position:absolute;
+  left:0;
+  right:0;
+  transform:translateY(-50%);
+  text-align:center;
+  white-space:nowrap;
   font-family:var(--sans);
   font-weight:500;
   font-size:clamp(26px,2.4vw,34px);
@@ -851,9 +861,14 @@ section + section{border-top:1px solid var(--line)}
   color:var(--bw-navy);
   font-variation-settings:"opsz" 96;
 }
-.s08-growth-item.peak .s08-growth-pct{color:var(--bw-blue);font-size:clamp(32px,2.9vw,42px)}
-.s08-growth-pct .pct{font-size:.5em;color:var(--gray);margin-left:2px;font-weight:400}
-.s08-growth-item.peak .s08-growth-pct .pct{color:var(--bw-blue);opacity:.7}
+.s08-growth-num .pct{font-size:.5em;color:var(--gray);margin-left:2px;font-weight:400}
+.s08-growth-num.peak{color:var(--bw-blue);font-size:clamp(32px,2.9vw,42px)}
+.s08-growth-num.peak .pct{color:var(--bw-blue);opacity:.7}
+.s08-growth-num.total{top:2.8%}
+.s08-growth-num.peak{top:15.6%}
+.s08-growth-num.base{top:59.3%}
+.s08-growth-num::before{content:"";position:absolute;left:-24px;top:50%;width:107px;height:1px;background:var(--line);transform:translateY(-50%)}
+.s08-growth-num.peak::before{background:var(--bw-blue);height:2px;width:96px}
 .s08-footnote{
   margin-top:20px;
   display:grid;
@@ -873,16 +888,100 @@ section + section{border-top:1px solid var(--line)}
   letter-spacing:.06em;
 }
 @media (max-width:1100px){
-  .s08-chart-grid{grid-template-columns:1fr}
-  .s08-growth{flex-direction:row;flex-wrap:wrap}
-  .s08-growth-title{flex-basis:100%;margin-bottom:0}
-  .s08-growth-item{flex:1 1 calc(33% - 8px);min-width:180px}
-  .s08-bars{height:240px}
+  .s08-chart-grid{grid-template-columns:1fr;grid-template-rows:auto auto auto}
+  .s08-chart-title{grid-column:1;grid-row:1;align-self:auto}
+  .s08-growth-title{grid-column:1;grid-row:auto;align-self:auto}
+  .s08-bars-wrap{grid-column:1;grid-row:2}
+  .s08-growth{grid-column:1;grid-row:auto}
+  .s08-growth-plot{position:static;min-height:0;padding:0;border-bottom:0;display:flex;flex-wrap:wrap;gap:12px}
+  .s08-growth-legendspace{display:none}
+  .s08-growth-num{position:static;transform:none;flex:1 1 calc(33% - 8px);min-width:140px;text-align:center}
+  .s08-growth-num::before{display:none}
+  .s08-bars{height:240px;min-height:0}
 }
-@media (max-width:780px){.s08-bars{height:180px}.s08-bar-val{display:none}.s08-bar-label{font-size:14px}.s08-growth-item{flex-basis:100%}}
+.s08-bars-mobile{display:none}
+@media (max-width:780px){
+  .s08-bars{display:none}
+  .s08-bars-wrap{overflow:visible}
+  .s08-bars-mobile{
+    display:grid;
+    grid-template-columns:repeat(3,1fr);
+    gap:18px;
+    height:260px;
+    padding:28px 4px 32px;
+    border-bottom:1px solid var(--line);
+    align-items:end;
+    position:relative;
+  }
+  .s08-mbar{
+    display:flex;
+    flex-direction:column;
+    align-items:stretch;
+    height:calc(var(--h, 100) * 1%);
+    position:relative;
+  }
+  .s08-mbar-val{
+    position:absolute;
+    top:-24px;
+    left:0;
+    right:0;
+    text-align:center;
+    font-family:var(--mono);
+    font-size:15px;
+    font-weight:600;
+    color:var(--bw-navy);
+    letter-spacing:.02em;
+    line-height:1;
+  }
+  .s08-mbar-stack{
+    flex:1;
+    width:100%;
+    display:flex;
+    flex-direction:column;
+    border-radius:6px 6px 0 0;
+    overflow:hidden;
+  }
+  .s08-mbar-cap{
+    background:linear-gradient(180deg,var(--bw-mid),var(--bw-blue));
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    color:#fff;
+    font-family:var(--mono);
+    font-size:13px;
+    font-weight:600;
+    letter-spacing:.02em;
+    min-height:20px;
+  }
+  .s08-mbar-base{
+    background:#DBE9FF;
+    flex:1;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    color:var(--bw-navy);
+    font-family:var(--mono);
+    font-size:14px;
+    font-weight:600;
+    letter-spacing:.02em;
+  }
+  .s08-mbar-label{
+    position:absolute;
+    bottom:-26px;
+    left:0;
+    right:0;
+    text-align:center;
+    font-family:var(--mono);
+    font-size:13px;
+    color:var(--gray);
+    letter-spacing:.04em;
+    white-space:nowrap;
+  }
+  .s08-growth-num{flex-basis:100%}
+}
 
 /* ============ SLIDE 09 — DIGITIZATION ============ */
-.s09-grid{display:grid;grid-template-columns:1.2fr 1fr;gap:20px;align-items:stretch}
+.s09-grid{display:grid;grid-template-columns:1.5fr 1fr;gap:20px;align-items:stretch}
 .s09-quad{
   display:grid;
   grid-template-columns:1fr 1fr;
@@ -1075,6 +1174,9 @@ section + section{border-top:1px solid var(--line)}
 }
 .s10-bar-label{font-family:var(--sans);font-weight:500;font-size:18px;color:var(--bw-navy);letter-spacing:-.015em;font-variation-settings:"opsz" 96}
 .s10-bars-axis{font-family:var(--mono);font-size:14px;color:var(--gray);letter-spacing:.04em;margin-top:18px;border-top:1px solid var(--line);padding-top:12px;line-height:1.5}
+.s10-foot-item{padding-left:1.6em;text-indent:-1.6em;line-height:1.5}
+.s10-foot-num{color:var(--bw-navy);margin-right:.4em}
+.s10-foot-src{margin-top:6px}
 .s10-reasons-wrap{display:flex;flex-direction:column;height:100%;gap:18px;padding-top:8px}
 .s10-reasons-head{
   font-family:var(--display);
@@ -1086,32 +1188,32 @@ section + section{border-top:1px solid var(--line)}
   margin:0 0 6px;
   font-variation-settings:"opsz" 96;
 }
-.s10-reasons{display:flex;flex-direction:column;flex:1;justify-content:space-between}
+.s10-reasons{display:grid;grid-template-columns:1fr;gap:12px;flex:1;align-content:stretch}
 .s10-reason{
-  display:grid;
-  grid-template-columns:auto 1fr;
-  gap:28px;
-  padding:24px 0;
-  border-bottom:1px solid var(--line);
-  align-items:start;
-  background:transparent;
-  flex:1;
+  display:flex;
+  flex-direction:column;
+  gap:10px;
+  padding:22px 22px 20px;
+  background:#fff;
+  border:1px solid var(--line);
+  border-radius:14px;
+  transition:transform .18s ease, border-color .18s ease, box-shadow .18s ease;
 }
-.s10-reason:first-child{padding-top:8px}
-.s10-reason:last-child{border-bottom:none;padding-bottom:8px}
+.s10-reason:hover{transform:translateY(-3px);border-color:var(--bw-blue);box-shadow:0 8px 24px -16px rgba(0,32,96,.18)}
 .s10-reason-num{
   font-family:var(--mono);
-  font-size:16px;
+  font-size:13px;
   color:var(--bw-blue);
   font-weight:600;
-  letter-spacing:.08em;
-  padding-top:3px;
+  letter-spacing:.12em;
 }
-.s10-reason-text{font-size:20px;line-height:1.55;color:var(--ink-2)}
-.s10-reason-text strong{color:var(--bw-navy);font-weight:600}
+.s10-reason-text{font-size:17px;line-height:1.5;color:var(--ink-2);margin:0}
+.s10-reason-text strong{color:var(--bw-navy);font-weight:600;display:block;font-size:19px;line-height:1.3;margin-bottom:6px;font-family:var(--display);letter-spacing:-.01em}
 @media (max-width:1100px){.s10-grid{grid-template-columns:1fr}}
+@media (max-width:900px){.s10-reasons{grid-template-columns:1fr;gap:10px}.s10-reason{padding:18px}}
 
 /* ============ SLIDE 11 — SAAS PLATFORM (PNG image) ============ */
+.s11-grid{display:grid;grid-template-columns:minmax(0,2.4fr) minmax(260px,1fr);gap:clamp(18px,2vw,28px);align-items:stretch}
 .s11-figure{
   background:#fff;
   border:1px solid var(--line);
@@ -1119,6 +1221,7 @@ section + section{border-top:1px solid var(--line)}
   padding:clamp(16px,2vw,28px);
   box-shadow:0 14px 36px -28px rgba(0,48,135,.28);
   display:flex;
+  align-items:center;
   justify-content:center;
 }
 .s11-figure img{
@@ -1127,8 +1230,19 @@ section + section{border-top:1px solid var(--line)}
   height:auto;
   display:block;
 }
+.s11-flow{display:flex;flex-direction:column;gap:14px;padding-top:4px}
+.s11-flow-eyebrow{font-family:var(--mono);font-size:14px;letter-spacing:.12em;color:var(--bw-blue);text-transform:uppercase;font-weight:600}
+.s11-steps{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:12px;flex:1}
+.s11-step{display:flex;gap:14px;padding:20px 22px;background:#fff;border:1px solid var(--line);border-radius:14px;transition:transform .18s ease,border-color .18s ease,box-shadow .18s ease;flex:1;align-items:flex-start}
+.s11-step:hover{transform:translateY(-3px);border-color:var(--bw-blue);box-shadow:0 8px 24px -16px rgba(0,32,96,.18)}
+.s11-step-num{flex:none;font-family:var(--mono);font-size:15px;font-weight:600;color:var(--bw-blue);letter-spacing:.12em;padding-top:3px;min-width:28px}
+.s11-step-body{flex:1}
+.s11-step-body strong{display:block;font-family:var(--display);font-size:20px;font-weight:600;color:var(--bw-navy);letter-spacing:-.01em;margin-bottom:12px;line-height:1.25}
+.s11-step-body p{margin:0;font-size:17px;line-height:1.5;color:var(--ink-2)}
+@media (max-width:1100px){.s11-grid{grid-template-columns:1fr}}
 
 /* ============ SLIDE 11B — PLATFORM ARCHITECTURE (PNG image) ============ */
+.s11b-stack{display:flex;flex-direction:column;gap:18px}
 .s11b-figure{
   background:#fff;
   border:1px solid var(--line);
@@ -1136,6 +1250,7 @@ section + section{border-top:1px solid var(--line)}
   padding:clamp(16px,2vw,28px);
   box-shadow:0 14px 36px -28px rgba(0,48,135,.28);
   display:flex;
+  align-items:center;
   justify-content:center;
 }
 .s11b-figure img{
@@ -1144,23 +1259,100 @@ section + section{border-top:1px solid var(--line)}
   height:auto;
   display:block;
 }
+.s11b-revenue{
+  display:flex;
+  align-items:center;
+  gap:clamp(20px,2.4vw,36px);
+  padding:22px clamp(20px,2vw,28px);
+  background:linear-gradient(110deg,#fff 0%,#f4f7fc 100%);
+  border:1px solid var(--line);
+  border-left:4px solid var(--bw-blue);
+  border-radius:14px;
+  transition:transform .18s ease,box-shadow .18s ease;
+}
+.s11b-revenue:hover{transform:translateY(-2px);box-shadow:0 10px 28px -18px rgba(0,32,96,.24)}
+.s11b-revenue-eyebrow{
+  flex:none;
+  font-family:var(--mono);
+  font-size:13px;
+  letter-spacing:.12em;
+  color:var(--bw-blue);
+  text-transform:uppercase;
+  font-weight:600;
+  white-space:nowrap;
+}
+.s11b-revenue-body{
+  flex:1;
+  font-family:var(--display);
+  font-size:20px;
+  line-height:1.4;
+  letter-spacing:-.01em;
+  color:var(--bw-navy);
+  font-weight:500;
+  margin:0;
+}
+.s11b-revenue-body em{font-style:normal;color:var(--bw-blue);font-weight:600}
+.s11b-revenue-tag{
+  flex:none;
+  display:inline-flex;
+  align-items:center;
+  gap:8px;
+  font-family:var(--mono);
+  font-size:13px;
+  font-weight:600;
+  letter-spacing:.08em;
+  text-transform:uppercase;
+  color:var(--bw-blue);
+  padding:10px 14px;
+  background:rgba(24,119,242,.08);
+  border-radius:8px;
+  white-space:nowrap;
+}
+.s11b-revenue-tag svg{width:14px;height:14px;stroke:currentColor;fill:none;stroke-width:2.4;stroke-linecap:round;stroke-linejoin:round}
+@media (max-width:900px){
+  .s11b-revenue{flex-direction:column;align-items:flex-start;gap:12px}
+  .s11b-revenue-body{font-size:17px}
+}
 
 /* ============ SLIDE 12 — USER ACCOUNTS MATRIX ============ */
-.s12-matrix{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;align-items:stretch}
+.s12-matrix{display:grid;grid-template-columns:72px repeat(3,1fr);gap:16px;align-items:stretch}
+.s12-corner{}
+.s12-row-label{
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  writing-mode:vertical-rl;
+  transform:rotate(180deg);
+  padding:18px 8px;
+  font-family:var(--sans);
+  font-weight:600;
+  font-size:clamp(16px,1.3vw,20px);
+  letter-spacing:.06em;
+  color:#fff;
+  border-radius:14px;
+  background:linear-gradient(180deg,var(--bw-blue),var(--bw-navy));
+  box-shadow:0 14px 36px -28px rgba(0,48,135,.28);
+}
+.s12-empty-cell{
+  border:1px dashed var(--line-2);
+  border-radius:14px;
+  background:repeating-linear-gradient(135deg,transparent 0 12px,rgba(0,48,135,.025) 12px 24px);
+  min-height:120px;
+}
 .s12-col-head{
   padding:18px 14px;
-  text-align:center;
   font-family:var(--sans);
   font-weight:500;
-  font-size:clamp(18px,1.6vw,22px);
+  font-size:clamp(22px,2vw,28px);
   letter-spacing:-.015em;
   border-radius:14px;
   color:#fff;
   background:linear-gradient(145deg,var(--bw-blue),var(--bw-navy));
   font-variation-settings:"opsz" 96;
+  text-align:center;
+  white-space:nowrap;
 }
-.s12-col-head .sub{font-size:14px;opacity:.78;font-weight:400;letter-spacing:0;margin-left:6px;white-space:nowrap}
-.s12-col-head{white-space:nowrap}
+.s12-col-head .sub{display:inline-block;margin-left:8px;vertical-align:baseline;font-size:.6em;opacity:.78;font-weight:400;letter-spacing:0;white-space:nowrap}
 .s12-cell{
   background:#fff;
   border:1px solid var(--line);
@@ -1218,7 +1410,7 @@ section + section{border-top:1px solid var(--line)}
 .s12-optbar-mark{width:48px;height:48px;border-radius:50%;border:2px dashed var(--bw-blue);flex-shrink:0}
 .s12-optbar-text{font-size:15px;line-height:1.55;color:var(--ink-2)}
 .s12-optbar-text strong{color:var(--bw-blue);font-weight:600}
-@media (max-width:900px){.s12-matrix{grid-template-columns:1fr}}
+@media (max-width:900px){.s12-matrix{grid-template-columns:1fr}.s12-row-label{writing-mode:horizontal-tb;transform:none;padding:10px 14px;min-height:0}.s12-empty-cell{min-height:60px}}
 
 /* ============ SLIDE 13 — CORE PROCESS ============ */
 .s13-figure{
@@ -1271,28 +1463,28 @@ section + section{border-top:1px solid var(--line)}
   padding:24px;
   display:flex;
   flex-direction:column;
-  gap:14px;
+  gap:18px;
   box-shadow:0 14px 36px -28px rgba(0,48,135,.22);
   transition:transform .3s var(--ease),border-color .3s var(--ease),box-shadow .3s var(--ease);
 }
 .s14-card:hover{transform:translateY(-2px);border-color:rgba(24,119,242,.4);box-shadow:0 18px 48px -24px rgba(0,48,135,.32)}
-.s14-icon{
-  width:48px;
-  height:48px;
-  border-radius:50%;
-  background:linear-gradient(145deg,var(--bw-blue),var(--bw-navy));
+.s14-name{font-family:var(--sans);font-weight:600;font-size:clamp(18px,1.5vw,22px);line-height:1.3;letter-spacing:-.015em;color:var(--bw-navy);font-variation-settings:"opsz" 96;text-align:center;min-height:2.6em}
+.s14-visual{
+  flex:1;
+  background:linear-gradient(180deg,#f8fafc 0%,#eef3fa 100%);
+  border-radius:14px;
   display:flex;
   align-items:center;
   justify-content:center;
-  color:#fff;
-  box-shadow:0 10px 22px -12px rgba(0,48,135,.4);
-  flex-shrink:0;
+  padding:16px;
+  min-height:180px;
+  overflow:hidden;
 }
-.s14-icon svg{width:22px;height:22px;stroke:currentColor;fill:none;stroke-width:1;stroke-linecap:round;stroke-linejoin:round}
-.s14-name{font-family:var(--sans);font-weight:600;font-size:clamp(20px,1.7vw,23px);line-height:1.25;letter-spacing:-.015em;color:var(--bw-navy);font-variation-settings:"opsz" 96}
-.s14-desc{font-size:20px;color:var(--ink-2);line-height:1.4}
+.s14-visual img{max-width:100%;max-height:220px;width:auto;height:auto;display:block;object-fit:contain}
+.s14-visual svg.s14-pictogram{width:auto;height:160px;stroke:var(--bw-navy);fill:none;stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round}
+.s14-visual svg.s14-pictogram .accent{stroke:var(--bw-blue)}
 @media (max-width:1024px){.s14-grid{grid-template-columns:repeat(2,1fr)}}
-@media (max-width:600px){.s14-grid{grid-template-columns:1fr}}
+@media (max-width:600px){.s14-grid{grid-template-columns:1fr}.s14-name{min-height:0}}
 
 /* ============ SLIDE 15 — VALUE PROPOSITION ============ */
 .s15-grid{display:grid;grid-template-columns:1fr 1fr;gap:24px;align-items:stretch}
@@ -1336,9 +1528,9 @@ section + section{border-top:1px solid var(--line)}
 }
 .s15-gain-block .s15-block-eyebrow{color:var(--bw-blue)}
 .s15-block-title{
-  font-family:var(--sans);
+  font-family:var(--display);
   font-weight:500;
-  font-size:clamp(18px,1.8vw,24px);
+  font-size:clamp(22px,2.2vw,30px);
   line-height:1.25;
   letter-spacing:-.02em;
   color:var(--bw-navy);
@@ -1349,30 +1541,32 @@ section + section{border-top:1px solid var(--line)}
 .s15-gain-block .s15-block-title{color:var(--bw-navy)}
 .s15-block-title em{font-style:normal;color:var(--bw-blue);font-weight:500}
 .s15-gain-block .s15-block-title em{color:var(--bw-blue)}
-.s15-list{
-  display:flex;
-  flex-direction:column;
+.s15-reasons{
+  display:grid;
+  grid-template-columns:1fr;
   gap:12px;
-  list-style:none;
+  flex:1;
   position:relative;
   z-index:1;
 }
-.s15-item{
-  display:grid;
-  grid-template-columns:auto 1fr;
-  gap:14px;
-  align-items:start;
-  font-size:20px;
-  line-height:1.4;
-  color:var(--ink-2);
-  padding:14px 0;
-  border-bottom:1px solid var(--line-2);
+.s15-reason{
+  display:flex;
+  flex-direction:row;
+  align-items:center;
+  gap:16px;
+  padding:18px 20px;
+  background:#fff;
+  border:1px solid var(--line);
+  border-radius:14px;
+  transition:transform .18s ease, border-color .18s ease, box-shadow .18s ease;
 }
-.s15-item:last-child{border-bottom:none}
-.s15-gain-block .s15-item{color:var(--ink-2);border-bottom-color:rgba(24,119,242,.18)}
-.s15-item strong{color:var(--bw-navy);font-weight:600;display:inline-block;margin-bottom:6px}
-.s15-gain-block .s15-item strong{color:var(--bw-navy)}
-.s15-pain-icon,.s15-gain-icon{
+.s15-reason:hover{transform:translateY(-3px);border-color:var(--bw-blue);box-shadow:0 8px 24px -16px rgba(0,32,96,.18)}
+.s15-reason-num{font-family:var(--mono);font-size:13px;color:var(--bw-blue);font-weight:600;letter-spacing:.12em}
+.s15-reason-icon{width:32px;height:32px;border-radius:50%;background:var(--bw-light);display:flex;align-items:center;justify-content:center;color:var(--bw-blue);flex-shrink:0}
+.s15-reason-icon svg{width:18px;height:18px;stroke:currentColor;fill:none;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.s15-reason-text{font-size:18px;line-height:1.4;color:var(--ink);margin:0;font-family:var(--sans)}
+.s15-reason-text strong{color:var(--ink);font-weight:600;font-family:var(--sans);letter-spacing:-.01em}
+.s15-gain-icon{
   width:28px;
   height:28px;
   border-radius:50%;
@@ -1382,11 +1576,6 @@ section + section{border-top:1px solid var(--line)}
   flex-shrink:0;
   margin-top:1px;
 }
-.s15-pain-icon{
-  background:var(--bw-light);
-  color:var(--bw-blue);
-}
-.s15-pain-icon svg{width:16px;height:16px;stroke:currentColor;fill:none;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
 .s15-gain-icon{
   background:linear-gradient(145deg,var(--bw-blue),var(--bw-mid));
   color:#fff;
@@ -1416,8 +1605,8 @@ section + section{border-top:1px solid var(--line)}
   flex-direction:column;
   align-items:center;
   justify-content:center;
-  gap:8px;
-  width:32%;
+  gap:10px;
+  width:30%;
   text-align:center;
   transform:translate(-50%,-50%);
   z-index:2;
@@ -1436,8 +1625,8 @@ section + section{border-top:1px solid var(--line)}
   margin:0;
   font-family:var(--sans);
 }
-.s15-pie-cell.tl{left:24%;top:36%;color:#fff}
-.s15-pie-cell.tr{left:76%;top:36%;color:var(--bw-navy)}
+.s15-pie-cell.tl{left:23%;top:35%;color:#fff}
+.s15-pie-cell.tr{left:77%;top:35%;color:var(--bw-navy)}
 .s15-pie-cell.bot{left:50%;top:80%;color:#fff}
 .s15-pie-hub{
   position:absolute;
@@ -1552,7 +1741,7 @@ section + section{border-top:1px solid var(--line)}
   left:0;top:9px;
   width:5px;height:5px;
   border-radius:50%;
-  background:var(--bw-blue);
+  background:var(--gray);
 }
 .s16-cell ul li strong{color:var(--bw-navy);font-weight:600}
 @media (max-width:900px){
@@ -1590,9 +1779,12 @@ section + section{border-top:1px solid var(--line)}
 .s18-row{display:grid;grid-template-columns:220px 1fr 1fr;border-bottom:1px solid var(--line-2)}
 .s18-row:last-child{border-bottom:none}
 .s18-row.head{background:var(--bg-3)}
-.s18-cell{padding:22px 24px;font-size:20px;line-height:1.45;color:var(--ink-2)}
-.s18-cell.label{font-family:var(--mono);font-size:13px;letter-spacing:.12em;text-transform:uppercase;color:var(--gray);font-weight:600;background:var(--bg-2);border-right:1px solid var(--line);display:flex;align-items:center}
-.s18-row.head .s18-cell{font-family:var(--sans);font-weight:600;font-size:22px;color:var(--ink);letter-spacing:-.015em;padding:22px 24px}
+.s18-cell{padding:22px 24px;font-size:22px;line-height:1.5;color:var(--ink-2);word-break:keep-all;text-wrap:pretty}
+.s18-cell ul{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:10px}
+.s18-cell ul li{position:relative;padding-left:18px}
+.s18-cell ul li::before{content:"";position:absolute;left:0;top:.65em;width:5px;height:5px;border-radius:50%;background:var(--bw-blue)}
+.s18-cell.label{font-family:var(--sans);font-size:22px;letter-spacing:-.015em;color:var(--bw-navy);font-weight:600;background:var(--bg-2);border-right:1px solid var(--line);display:flex;align-items:center}
+.s18-row.head .s18-cell{font-family:var(--sans);font-weight:600;font-size:26px;color:var(--ink);letter-spacing:-.015em;padding:22px 24px}
 .s18-row.head .s18-cell.label{font-family:var(--mono);font-size:13px;color:var(--gray);font-weight:600;letter-spacing:.12em}
 .s18-row.head .s18-cell.vendor{color:var(--bw-blue);border-top:3px solid var(--bw-blue)}
 .s18-row.head .s18-cell.dealer{color:var(--bw-navy);border-top:3px solid var(--bw-blue)}
@@ -1604,9 +1796,9 @@ section + section{border-top:1px solid var(--line)}
 .s19-board{
   position:relative;
   overflow:hidden;
-  min-height:520px;
+  min-height:0;
   border-radius:20px;
-  padding:clamp(24px,3vw,40px);
+  padding:clamp(18px,2.2vw,28px);
   background:#fff;
   color:var(--ink);
   border:1px solid var(--line);
@@ -1626,19 +1818,19 @@ section + section{border-top:1px solid var(--line)}
   background:radial-gradient(circle at 88% 18%,rgba(24,119,242,.12),transparent 26%);
   pointer-events:none;
 }
-.s19-content{position:relative;z-index:1;display:flex;flex-direction:column;gap:20px}
+.s19-content{position:relative;z-index:1;display:flex;flex-direction:column;gap:14px}
 .s19-kpis{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
-.s19-kpi{background:var(--bg-2);border:1px solid var(--line);border-radius:14px;padding:18px 20px}
+.s19-kpi{background:var(--bg-2);border:1px solid var(--line);border-radius:14px;padding:13px 18px}
 .s19-kpi-label{font-family:var(--mono);font-size:13px;line-height:1.2;letter-spacing:.14em;text-transform:uppercase;color:var(--gray);font-weight:600;margin-bottom:8px}
-.s19-kpi-value{font-family:var(--display);font-size:clamp(32px,2.8vw,46px);line-height:1;font-weight:500;letter-spacing:-.035em;color:var(--bw-navy);font-variation-settings:"opsz" 96}
+.s19-kpi-value{font-family:var(--display);font-size:clamp(28px,2.4vw,40px);line-height:1;font-weight:500;letter-spacing:-.035em;color:var(--bw-navy);font-variation-settings:"opsz" 96}
 .s19-kpi-note{font-size:17px;line-height:1.35;color:var(--ink-3);margin-top:8px}
 .s19-market-list{display:flex;flex-direction:column;gap:0;background:#fff;border:1px solid var(--line);border-radius:16px;overflow:hidden}
-.s19-market-row{display:grid;grid-template-columns:190px 1fr;align-items:stretch;border-bottom:1px solid var(--line-2);min-height:104px}
+.s19-market-row{display:grid;grid-template-columns:190px 1fr;align-items:stretch;border-bottom:1px solid var(--line-2);min-height:72px}
 .s19-market-row:last-child{border-bottom:none}
 .s19-country{display:flex;align-items:center;padding:0 26px;background:var(--bw-light);border-right:1px solid var(--line);font-family:var(--sans);font-size:24px;line-height:1.1;font-weight:600;color:var(--bw-blue);letter-spacing:-.01em}
-.s19-row-main{display:grid;grid-template-columns:minmax(0,1fr) 280px;gap:18px;align-items:center;padding:20px 24px}
+.s19-row-main{display:flex;align-items:center;padding:12px 22px}
 .s19-logos{display:flex;flex-wrap:wrap;gap:10px;align-items:center}
-.s19-logo-chip{display:flex;align-items:center;justify-content:center;height:42px;min-width:86px;padding:6px 10px;background:#fff;border:1px solid var(--line);border-radius:6px;box-shadow:0 12px 24px -22px rgba(0,48,135,.42)}
+.s19-logo-chip{display:flex;align-items:center;justify-content:center;height:38px;min-width:82px;padding:5px 9px;background:#fff;border:1px solid var(--line);border-radius:6px;box-shadow:0 12px 24px -22px rgba(0,48,135,.42)}
 .s19-logo-chip img{display:block;max-width:118px;max-height:28px;object-fit:contain}
 .s19-logo-chip.wide img{max-width:142px}
 .s19-row-text{font-size:20px;line-height:1.35;color:var(--ink-2);letter-spacing:-.01em}
@@ -1646,6 +1838,23 @@ section + section{border-top:1px solid var(--line)}
 .s19-impact{display:grid;grid-template-columns:auto 1fr;gap:18px;align-items:center;background:linear-gradient(160deg,#EEF5FF,#DBE9FF);border:1px solid rgba(24,119,242,.24);border-radius:16px;padding:20px 24px;color:var(--bw-navy)}
 .s19-impact-mark{font-family:var(--mono);font-size:13px;letter-spacing:.16em;text-transform:uppercase;color:var(--bw-blue);font-weight:700;background:#fff;border:1px solid rgba(24,119,242,.22);border-radius:100px;padding:8px 12px}
 .s19-impact-text{font-family:var(--sans);font-size:clamp(23px,2vw,31px);line-height:1.2;font-weight:600;letter-spacing:-.025em}
+.s19-chart{margin-top:14px;background:#fff;border:1px solid var(--line);border-radius:20px;padding:14px 24px 12px;box-shadow:0 14px 36px -28px rgba(0,48,135,.28)}
+.s19-chart-hero{margin-top:0}
+.s19-board{margin-top:14px}
+.s19-chart-head{display:flex;align-items:center;justify-content:space-between;gap:16px;flex-wrap:wrap;margin-bottom:6px}
+.s19-chart-title{font-family:var(--sans);font-size:clamp(15px,1.35vw,19px);font-weight:500;letter-spacing:-.015em;color:var(--bw-navy)}
+.s19-chart-unit{font-family:var(--mono);font-size:.78em;color:var(--gray);margin-left:8px}
+.s19-chart-badge{font-family:var(--mono);font-size:13px;letter-spacing:.14em;text-transform:uppercase;color:var(--bw-blue);font-weight:700;background:var(--bw-light);border:1px solid rgba(24,119,242,.22);border-radius:100px;padding:7px 14px;white-space:nowrap}
+.s19-chart svg{display:block;width:100%;height:auto}
+.s19-grid{stroke:var(--line);stroke-width:1}
+.s19-gridlabel{fill:var(--gray);font-family:var(--mono);font-size:13px;text-anchor:end}
+.s19-area{fill:url(#s19grad)}
+.s19-line{fill:none;stroke:var(--bw-blue);stroke-width:2.5;stroke-linejoin:round;stroke-linecap:round}
+.s19-dot{fill:#fff;stroke:var(--bw-blue);stroke-width:2.5}
+.s19-val{fill:var(--bw-navy);font-family:var(--mono);font-size:15px;font-weight:600;text-anchor:middle}
+.s19-xlabel{fill:var(--gray);font-family:var(--mono);font-size:13px;text-anchor:middle}
+.s19-chart-foot{margin-top:8px;font-family:var(--mono);font-size:14px;letter-spacing:.04em;color:var(--gray)}
+#slide-19 .section-head{margin-bottom:clamp(24px,3vw,40px)}
 @media (max-width:900px){
   .s19-board{padding:30px 22px}
   .s19-kpis{grid-template-columns:1fr}
@@ -1683,28 +1892,30 @@ section + section{border-top:1px solid var(--line)}
 @media (max-width:700px){.s2x-note{padding:16px 20px}.s2x-note li{font-size:16px}}
 
 /* ============ SLIDE 22 — STANDALONE vs API CONNECTED (matches s18 style) ============ */
-.s22-table{display:grid;grid-template-columns:220px 1fr 1fr;border:1px solid var(--line);border-radius:20px;overflow:hidden;background:#fff}
-.s22-cell{padding:16px 20px;font-size:17px;line-height:1.45;color:var(--ink-2);border-bottom:1px solid var(--line-2)}
+.s22-table{display:grid;grid-template-columns:220px 1fr 1fr;grid-template-rows:auto repeat(4,1fr);min-height:clamp(440px,54vh,560px);border:1px solid var(--line);border-radius:20px;overflow:hidden;background:#fff}
+.s22-cell:not(.label):not(.head){display:flex;flex-direction:column;justify-content:center}
+.s22-cell{padding:22px 24px;font-size:22px;line-height:1.5;color:var(--ink-2);border-bottom:1px solid var(--line-2);word-break:keep-all;text-wrap:pretty}
 .s22-cell:last-child,.s22-cell:nth-last-child(2),.s22-cell:nth-last-child(3){border-bottom:none}
-.s22-cell.label{font-family:var(--mono);font-size:13px;letter-spacing:.12em;text-transform:uppercase;color:var(--gray);font-weight:600;background:var(--bg-2);border-right:1px solid var(--line);display:flex;align-items:center}
-.s22-cell.head{font-family:var(--sans);font-weight:600;font-size:19px;letter-spacing:-.015em;padding:16px 20px;background:var(--bg-3)}
+.s22-cell.label{font-family:var(--sans);font-size:22px;letter-spacing:-.015em;color:var(--bw-navy);font-weight:600;background:var(--bg-2);border-right:1px solid var(--line);display:flex;align-items:center}
+.s22-cell.head{font-family:var(--sans);font-weight:600;font-size:26px;letter-spacing:-.015em;padding:22px 24px;background:var(--bg-3)}
 .s22-cell.head.alone{color:var(--bw-blue);border-top:3px solid var(--bw-blue)}
 .s22-cell.head.api{color:var(--bw-navy);border-top:3px solid var(--bw-blue)}
 .s22-cell.alone{border-right:1px solid var(--line-2)}
 .s22-cell strong{color:var(--ink);font-weight:600}
-.s22-cell ul{list-style:none;display:flex;flex-direction:column;gap:8px;margin:0;padding:0}
+.s22-cell ul{list-style:none;display:flex;flex-direction:column;gap:10px;margin:0;padding:0}
 .s22-cell li{padding-left:18px;position:relative}
-.s22-cell li::before{content:"";position:absolute;left:0;top:12px;width:6px;height:6px;border-radius:50%;background:var(--bw-blue)}
+.s22-cell li::before{content:"";position:absolute;left:0;top:.65em;width:5px;height:5px;border-radius:50%;background:var(--bw-blue)}
 .s22-cell li.con{color:var(--ink-3)}
 .s22-cell li.con::before{background:var(--gray)}
-@media (max-width:900px){.s22-table{grid-template-columns:1fr 1fr}.s22-cell.label{grid-column:1/-1;border-right:none;border-bottom:1px solid var(--line);padding:10px 22px}}
+@media (max-width:900px){.s22-table{grid-template-columns:1fr 1fr;grid-template-rows:none;min-height:0}.s22-cell:not(.label):not(.head){justify-content:flex-start}.s22-cell.label{grid-column:1/-1;border-right:none;border-bottom:1px solid var(--line);padding:10px 22px}}
 
 /* ============ SLIDE 23 — PILOT TIMELINE ============ */
 .s23-timeline{
   display:grid;
   grid-template-columns:96px repeat(10,1fr) 140px;
   grid-auto-rows:minmax(0,auto);
-  grid-template-rows:auto auto auto auto auto auto;
+  grid-template-rows:auto 1fr 1fr 1fr 1fr 1fr;
+  min-height:clamp(420px,52vh,520px);
   gap:6px;
   background:#fff;
   border:1px solid var(--line);
@@ -1769,7 +1980,7 @@ section + section{border-top:1px solid var(--line)}
   line-height:1.3;
   padding:12px 10px;
 }
-@media (max-width:1100px){.s23-timeline{overflow-x:auto;min-width:1100px}}
+@media (max-width:1100px){.s23-timeline{overflow-x:auto;min-width:1100px;min-height:0;grid-template-rows:auto auto auto auto auto auto}}
 #slide-12 .section-wrap,#slide-17 .section-wrap,#slide-23 .section-wrap,#slide-24 .section-wrap{padding-top:clamp(48px,5vw,72px);padding-bottom:clamp(24px,2.4vw,40px)}
 
 /* ============ SLIDE 24 — PRICING (3 col × 6 row matrix) ============ */
@@ -1777,16 +1988,21 @@ section + section{border-top:1px solid var(--line)}
   display:grid;
   grid-template-columns:260px 1fr 1fr;
   grid-template-rows:auto 1fr auto 1fr 1fr auto;
-  gap:6px;
+  column-gap:8px;
+  row-gap:12px;
   align-items:stretch;
 }
+.s24-band{grid-column:1/4;border-radius:18px;background:var(--bg-2);border:1px solid var(--line);pointer-events:none}
+.s24-band.onb{grid-row:2/4}
+.s24-band.cust{grid-row:4}
+.s24-band.mly{grid-row:5/7}
 .s24-h{
-  padding:14px;
+  padding:16px;
   text-align:center;
   border-radius:14px;
   font-family:var(--sans);
   font-weight:600;
-  font-size:clamp(17px,1.5vw,20px);
+  font-size:clamp(22px,2vw,28px);
   color:#fff;
   letter-spacing:-.015em;
   display:flex;
@@ -1808,10 +2024,10 @@ section + section{border-top:1px solid var(--line)}
 .s24-cat-name{
   font-family:var(--sans);
   font-weight:600;
-  font-size:clamp(17px,1.5vw,20px);
+  font-size:clamp(20px,1.8vw,24px);
   letter-spacing:-.015em;
   color:var(--bw-navy);
-  margin-bottom:10px;
+  margin-bottom:20px;
 }
 .s24-cat-list{list-style:none;display:flex;flex-direction:column;gap:6px;margin:0;padding:0}
 .s24-cat-list li{padding-left:14px;position:relative;font-size:20px;color:var(--ink-2);line-height:1.35}
@@ -1845,14 +2061,15 @@ section + section{border-top:1px solid var(--line)}
 .s24-cell.shared.full{font-weight:600}
 .s24-onb-1{grid-column:2;grid-row:2}
 .s24-onb-2{grid-column:3;grid-row:2}
-.s24-onb-note{grid-column:2/4;grid-row:3}
+.s24-onb-note{grid-column:2/4;grid-row:3;min-height:72px;padding:18px 22px}
 .s24-cust{grid-column:2/4;grid-row:4}
 .s24-mly-1{grid-column:2;grid-row:5}
 .s24-mly-2{grid-column:3;grid-row:5}
-.s24-mly-note{grid-column:2/4;grid-row:6}
+.s24-mly-note{grid-column:2/4;grid-row:6;min-height:72px;padding:18px 22px}
 @media (max-width:900px){
   .s24-matrix{grid-template-columns:1fr 1fr}
   .s24-cat,.s24-h.phase1,.s24-h.phase2,.s24-cell{grid-column:auto;grid-row:auto}
+  .s24-band{display:none}
 }
 
 /* ============ SLIDE 25 — CONTACT HERO ============ */
@@ -1876,7 +2093,7 @@ section + section{border-top:1px solid var(--line)}
 @media (max-width:1024px){.s25-inner{grid-template-columns:1fr;gap:32px}}
 
 /* ============ FOOTER ============ */
-.footer{background:var(--ink);color:#fff;padding:72px var(--gutter) 32px;min-height:auto;display:block}
+.footer{background:var(--ink);color:#fff;padding:72px 64px 32px;min-height:auto;display:block}
 .footer-inner{max-width:var(--container);margin:0 auto}
 .footer-cta{display:grid;grid-template-columns:1.3fr 1fr;gap:40px;padding-bottom:40px;border-bottom:1px solid rgba(255,255,255,.08);margin-bottom:32px;align-items:start}
 .footer-h{font-family:var(--display);font-weight:400;font-size:clamp(24px,3vw,38px);line-height:1.12;letter-spacing:-.025em;color:#fff;font-variation-settings:"opsz" 144,"SOFT" 100}
@@ -1892,10 +2109,10 @@ section + section{border-top:1px solid var(--line)}
 @media (max-width:780px){.footer-cta{grid-template-columns:1fr;gap:24px}.footer-meta{flex-direction:column;gap:12px;text-align:center}}
 
 /* ============ CARD HOVER (unified) ============ */
-.s02-bullet,.s03-leader,.s04-card,.s05-pod,.s05-mini,.s06-pod,.s06-benefit,.s07-stat,.s08-growth-item,.s09-cat,.s12-cell,.s14-card,.s15-pain-block,.s15-gain-block,.s16-cell,.s16-cat,.s16-sub,.s22-cell:not(.label):not(.head),.s23-task,.s24-cell,.s24-cat,.stat,.leader,.timeline-item{
+.s02-bullet,.s03-leader,.s04-card,.s05-pod,.s05-mini,.s06-pod,.s06-benefit,.s07-stat,.s09-cat,.s12-cell,.s14-card,.s15-pain-block,.s15-gain-block,.s16-cell,.s16-cat,.s16-sub,.s22-cell:not(.label):not(.head),.s23-task,.s24-cell,.s24-cat,.stat,.leader,.timeline-item{
   transition:transform .25s var(--ease),box-shadow .25s var(--ease),border-color .25s var(--ease);
 }
-.s02-bullet:hover,.s03-leader:hover,.s04-card:hover,.s05-pod:hover,.s05-mini:hover,.s06-pod:hover,.s06-benefit:hover,.s07-stat:hover,.s08-growth-item:hover,.s09-cat:hover,.s12-cell:hover,.s14-card:hover,.s15-pain-block:hover,.s15-gain-block:hover,.s16-cell:hover,.s16-cat:hover,.s16-sub:hover,.s22-cell:not(.label):not(.head):hover,.s23-task:hover,.s24-cell:hover,.s24-cat:hover,.leader:hover,.timeline-item:hover{
+.s02-bullet:hover,.s03-leader:hover,.s04-card:hover,.s05-pod:hover,.s05-mini:hover,.s06-pod:hover,.s06-benefit:hover,.s07-stat:hover,.s09-cat:hover,.s12-cell:hover,.s14-card:hover,.s15-pain-block:hover,.s15-gain-block:hover,.s16-cell:hover,.s16-cat:hover,.s16-sub:hover,.s22-cell:not(.label):not(.head):hover,.s23-task:hover,.s24-cell:hover,.s24-cat:hover,.leader:hover,.timeline-item:hover{
   transform:translateY(-3px);
   box-shadow:0 18px 40px -16px rgba(0,48,135,.22);
   border-color:rgba(24,119,242,.45);
@@ -1918,6 +2135,7 @@ section + section{border-top:1px solid var(--line)}
 /* ============ MOBILE OPTIMIZATION (unified) ============ */
 @media (max-width:900px){
   .section-wrap{padding:clamp(48px,7vw,72px) clamp(20px,4vw,32px) clamp(28px,3vw,40px)}
+  .s01-inner{padding-left:clamp(20px,4vw,32px);padding-right:clamp(20px,4vw,32px)}
   .h-section{font-size:clamp(24px,4vw,32px)!important}
   .h-display{font-size:clamp(36px,6.5vw,56px)!important}
   .h-sub{font-size:clamp(20px,2.4vw,24px)!important}
@@ -3447,7 +3665,9 @@ html.ipad-mode .hero { min-height: 100vh !important; height: auto !important; }
   width: 100%;
   max-width: 1600px;
   margin: 0 auto;
-  padding: 64px clamp(32px, 4vw, 64px) 28px;
+  flex-shrink: 0;
+  align-self: stretch;
+  padding: 64px 64px 28px;
 }
 .section-head {
   margin-bottom: 20px !important;
@@ -5552,13 +5772,13 @@ section#listening .meta-row .meta-value {
   section, .hero { min-height: 100vh; }
 }
 @media (min-width: 1101px) and (max-height: 1130px) {
-  .section-wrap, .hero-inner, .footer-inner { zoom: 0.92; }
+  .section-wrap, .hero-inner, .footer-inner, .s01-inner { zoom: 0.92; }
 }
 @media (min-width: 1101px) and (max-height: 1020px) {
-  .section-wrap, .hero-inner, .footer-inner { zoom: 0.85; }
+  .section-wrap, .hero-inner, .footer-inner, .s01-inner { zoom: 0.85; }
 }
 @media (min-width: 1101px) and (max-height: 920px) {
-  .section-wrap, .hero-inner, .footer-inner { zoom: 0.78; }
+  .section-wrap, .hero-inner, .footer-inner, .s01-inner { zoom: 0.78; }
 }
 </style>
 </head>
@@ -6251,33 +6471,30 @@ section#listening .meta-row .meta-value {
     </g>
   </svg>
   <div class="s01-inner">
-    <div class="s01-meta reveal">Fin2B · Điểm nhấn nổi bật</div>
-    <h1 class="s01-title reveal">
+    <span class="eyebrow hero-eyebrow reveal">Fin2B · Điểm nhấn nổi bật</span>
+    <h1 class="h-display reveal" style="margin-bottom:clamp(40px,5vw,64px);max-width:30ch">
       Khai phá <span class="accent">$300B</span> thị trường SCF<br>tại <span class="accent">Đông Nam Á và Ấn Độ</span>.
     </h1>
-    <div class="s01-sig reveal">
-      <div class="s01-sig-mark">Fin2B</div>
-      <div class="s01-sig-meta">
-        <strong>Fintech Tài trợ chuỗi cung ứng</strong>
-        <span>Thành lập 2015 · Seoul · Singapore · Việt Nam</span>
+    <div class="hero-stats reveal-stagger">
+      <div class="stat">
+        <div class="stat-num">2015</div>
+        <div class="stat-label">Thành lập tháng 10/2015, một Fintech trong lĩnh vực Tài trợ chuỗi cung ứng</div>
       </div>
-    </div>
-    <div class="s01-stats reveal-stagger">
-      <div class="s01-stat">
-        <div class="s01-stat-num accent">$<span class="counter" data-count="400">400</span><span class="unit">M+</span></div>
-        <div class="s01-stat-label">Dư nợ đã giải ngân</div>
+      <div class="stat">
+        <div class="stat-num"><span class="counter" data-count="3">3</span></div>
+        <div class="stat-label">Quốc gia — trụ sở tại Hàn Quốc cùng các công ty con tại Singapore và Việt Nam</div>
       </div>
-      <div class="s01-stat">
-        <div class="s01-stat-num"><span class="counter" data-count="7">7</span></div>
-        <div class="s01-stat-label">Định chế tài chính</div>
+      <div class="stat">
+        <div class="stat-num">~$<span class="counter" data-count="4">4</span><span class="unit">M</span></div>
+        <div class="stat-label">Đã thu hút ~4 triệu USD vốn đầu tư kể từ tháng 3/2016</div>
       </div>
-      <div class="s01-stat">
-        <div class="s01-stat-num"><span class="counter" data-count="3">3</span></div>
-        <div class="s01-stat-label">Thị trường đang hoạt động</div>
+      <div class="stat">
+        <div class="stat-num"><span class="counter" data-count="7">7</span></div>
+        <div class="stat-label">Định chế tài chính chúng tôi phục vụ tại Việt Nam · Indonesia · Ấn Độ</div>
       </div>
-      <div class="s01-stat">
-        <div class="s01-stat-num accent"><span class="counter" data-count="95">95</span><span class="unit">% so với cùng kỳ</span></div>
-        <div class="s01-stat-label">Tăng trưởng dư nợ</div>
+      <div class="stat">
+        <div class="stat-num">$<span class="counter" data-count="400">400</span><span class="unit">M+</span></div>
+        <div class="stat-label">Hơn ~400 triệu USD đã được giải ngân cho vay qua nền tảng đến nay</div>
       </div>
     </div>
   </div>
@@ -6371,7 +6588,7 @@ section#listening .meta-row .meta-value {
         <ul class="s04-card-list">
           <li><span>Cuộc thi khởi nghiệp lớn nhất châu Á do đơn vị nhà nước Việt Nam tổ chức — <strong>BSSC</strong> (Trung tâm Hỗ trợ Khởi nghiệp — Business Startup Support Center).</span></li>
           <li><span>Hơn <strong>2.000 hồ sơ khởi nghiệp</strong> từ 34 quốc gia.</span></li>
-          <li><span>Vào Top 50 ở vòng sơ loại, sau đó đạt <strong>Top 5 vòng chung kết</strong>.</span></li>
+          <li><span>Vào Top 50 ở vòng sơ loại,<br>sau đó đạt <strong>Top 5 vòng chung kết</strong> (25/8/2023).</span></li>
         </ul>
       </div>
     </div>
@@ -6472,45 +6689,20 @@ section#listening .meta-row .meta-value {
         </div>
       </div>
 
-      <div class="s05-benefits">
-        <div class="s05-benefit">
-          <div class="s05-benefit-icon">
-            <!-- lucide: circle-check -->
-            <svg viewBox="0 0 24 24" aria-hidden="true">
-              <circle cx="12" cy="12" r="10"/>
-              <path d="m9 12 2 2 4-4"/>
-            </svg>
-          </div>
-          <div>
-            <div class="s05-benefit-title">Vốn lưu động vững mạnh hơn</div>
-            <div class="s05-benefit-text">Giải phóng dòng tiền kẹt trong khoản phải thu và hàng tồn kho</div>
-          </div>
+      <div class="s05-detail">
+        <div class="s05-detail-card">
+          <ul class="s05-detail-list">
+            <li>Kỳ hạn khoản phải thu: trung bình 45–60 ngày</li>
+            <li>Giao dịch lặp lại theo tháng</li>
+            <li>Chiết khấu khoản phải thu = Tận dụng uy tín tín dụng của Anchor</li>
+          </ul>
         </div>
-        <div class="s05-benefit">
-          <div class="s05-benefit-icon">
-            <!-- lucide: shield-check -->
-            <svg viewBox="0 0 24 24" aria-hidden="true">
-              <path d="M20 13c0 5-3.5 7.5-7.66 8.95a1 1 0 0 1-.67-.01C7.5 20.5 4 18 4 13V6a1 1 0 0 1 1-1c2 0 4.5-1.2 6.24-2.72a1.17 1.17 0 0 1 1.52 0C14.51 3.81 17 5 19 5a1 1 0 0 1 1 1z"/>
-              <path d="m9 12 2 2 4-4"/>
-            </svg>
-          </div>
-          <div>
-            <div class="s05-benefit-title">Rủi ro thấp hơn</div>
-            <div class="s05-benefit-text">Dòng tiền được anchor — doanh nghiệp có uy tín tín dụng — đứng sau bảo đảm</div>
-          </div>
-        </div>
-        <div class="s05-benefit">
-          <div class="s05-benefit-icon">
-            <!-- lucide: trending-up -->
-            <svg viewBox="0 0 24 24" aria-hidden="true">
-              <polyline points="22 7 13.5 15.5 8.5 10.5 2 17"/>
-              <polyline points="16 7 22 7 22 13"/>
-            </svg>
-          </div>
-          <div>
-            <div class="s05-benefit-title">Tăng trưởng bền vững</div>
-            <div class="s05-benefit-text">Thanh khoản cải thiện hỗ trợ mở rộng kinh doanh</div>
-          </div>
+        <div class="s05-detail-card">
+          <ul class="s05-detail-list">
+            <li>Sản phẩm thường được thanh toán trước khi giao hàng</li>
+            <li>Thanh khoản được bảo đảm sau khi bán cho khách hàng cuối</li>
+            <li>Tận dụng hàng tồn kho và sự hỗ trợ của Anchor để giảm thiểu rủi ro</li>
+          </ul>
         </div>
       </div>
     </div>
@@ -6704,13 +6896,13 @@ section#listening .meta-row .meta-value {
     <div class="s07-map-panel reveal">
       <div class="s07-map-title">Quy mô tiềm năng tài sản SCF toàn cầu (tính đến 2023)<sup>1</sup>: <span class="accent">USD ~5,5T</span></div>
       <div class="s07-map-stage">
-        <img class="s07-map-img" src="assets/map.png" alt="Bản đồ thế giới thể hiện tiềm năng tài sản SCF toàn cầu theo khu vực">
-        <div class="s07-region" style="left:15%;top:30%">Bắc Mỹ<span class="amount">USD ~1.500B</span></div>
-        <div class="s07-region" style="left:49%;top:24%">Châu Âu<span class="amount">USD ~1.300B</span></div>
-        <div class="s07-region" style="left:74%;top:34%">Châu Á<span class="amount">USD ~2.100B</span></div>
-        <div class="s07-region" style="left:26%;top:66%">Nam Mỹ<span class="amount">USD ~300B</span></div>
-        <div class="s07-region" style="left:54%;top:56%">Châu Phi<span class="amount">USD ~150B</span></div>
-        <div class="s07-region" style="left:84%;top:72%">Châu Đại Dương<span class="amount">USD ~150B</span></div>
+        <img class="s07-map-img" src="assets/map_2.png" alt="Bản đồ thế giới thể hiện tiềm năng tài sản SCF toàn cầu theo khu vực">
+        <div class="s07-region" style="left:20%;top:36%">Bắc Mỹ<span class="amount"><span class="cur">USD</span> ~<span class="num"><span class="counter" data-count="1500">1.500</span><span class="ghost">1.500</span></span>B</span></div>
+        <div class="s07-region" style="left:52%;top:37%">Châu Âu<span class="amount"><span class="cur">USD</span> ~<span class="num"><span class="counter" data-count="1300">1.300</span><span class="ghost">1.300</span></span>B</span></div>
+        <div class="s07-region" style="left:74%;top:39%">Châu Á<span class="amount"><span class="cur">USD</span> ~<span class="num"><span class="counter" data-count="2100">2.100</span><span class="ghost">2.100</span></span>B</span></div>
+        <div class="s07-region" style="left:28%;top:73%">Nam Mỹ<span class="amount"><span class="cur">USD</span> ~<span class="num"><span class="counter" data-count="300">300</span><span class="ghost">300</span></span>B</span></div>
+        <div class="s07-region" style="left:54%;top:64%">Châu Phi<span class="amount"><span class="cur">USD</span> ~<span class="num"><span class="counter" data-count="150">150</span><span class="ghost">150</span></span>B</span></div>
+        <div class="s07-region" style="left:84%;top:80%">Châu Đại Dương<span class="amount"><span class="cur">USD</span> ~<span class="num"><span class="counter" data-count="150">150</span><span class="ghost">150</span></span>B</span></div>
       </div>
       <div class="s07-footnote">
         <div class="s07-footnote-num">1.</div>
@@ -6732,8 +6924,9 @@ section#listening .meta-row .meta-value {
     </div>
 
     <div class="s08-chart reveal">
-      <div class="s08-chart-title">Xu hướng tiềm năng tài sản SCF toàn cầu (2009–2023)<sup>1</sup></div>
       <div class="s08-chart-grid">
+        <div class="s08-chart-title">Xu hướng tiềm năng tài sản SCF toàn cầu (2009–2023)<sup>1</sup></div>
+        <div class="s08-growth-title">Tốc độ tăng trưởng hằng năm</div>
         <div class="s08-bars-wrap">
           <div class="s08-bars">
             <div class="s08-bar"><div class="s08-bar-stack" style="height:52%"><div class="s08-bar-cap" style="height:7%"><span class="s08-bar-cap-val tiny">0,2</span></div><div class="s08-bar-base" style="height:93%"><span class="s08-bar-base-val">2,7</span></div><span class="s08-bar-val">2,9</span></div><span class="s08-bar-label">2009</span></div>
@@ -6752,6 +6945,32 @@ section#listening .meta-row .meta-value {
             <div class="s08-bar"><div class="s08-bar-stack" style="height:96%"><div class="s08-bar-cap" style="height:23%"><span class="s08-bar-cap-val">1,2</span></div><div class="s08-bar-base" style="height:77%"><span class="s08-bar-base-val">4,1</span></div><span class="s08-bar-val">5,3</span></div><span class="s08-bar-label">2022</span></div>
             <div class="s08-bar"><div class="s08-bar-stack" style="height:100%"><div class="s08-bar-cap" style="height:24%"><span class="s08-bar-cap-val">1,3</span></div><div class="s08-bar-base" style="height:76%"><span class="s08-bar-base-val">4,2</span></div><span class="s08-bar-val">5,5</span></div><span class="s08-bar-label">2023</span></div>
           </div>
+          <div class="s08-bars-mobile" aria-hidden="true">
+            <div class="s08-mbar" style="--h:74">
+              <span class="s08-mbar-val">$4,1T</span>
+              <div class="s08-mbar-stack">
+                <div class="s08-mbar-cap" style="height:9.8%">0,4</div>
+                <div class="s08-mbar-base">3,7</div>
+              </div>
+              <span class="s08-mbar-label">2009–13</span>
+            </div>
+            <div class="s08-mbar" style="--h:80">
+              <span class="s08-mbar-val">$4,4T</span>
+              <div class="s08-mbar-stack">
+                <div class="s08-mbar-cap" style="height:18.2%">0,8</div>
+                <div class="s08-mbar-base">3,6</div>
+              </div>
+              <span class="s08-mbar-label">2014–18</span>
+            </div>
+            <div class="s08-mbar" style="--h:100">
+              <span class="s08-mbar-val">$5,5T</span>
+              <div class="s08-mbar-stack">
+                <div class="s08-mbar-cap" style="height:23.6%">1,3</div>
+                <div class="s08-mbar-base">4,2</div>
+              </div>
+              <span class="s08-mbar-label">2019–23</span>
+            </div>
+          </div>
           <div class="s08-legend">
             <div class="s08-legend-item"><span class="s08-legend-dot base"></span>Chưa khai thác</div>
             <div class="s08-legend-item"><span class="s08-legend-dot cap"></span>Đã khai thác</div>
@@ -6759,16 +6978,12 @@ section#listening .meta-row .meta-value {
         </div>
 
         <div class="s08-growth">
-          <div class="s08-growth-title">Tốc độ tăng trưởng hằng năm</div>
-          <div class="s08-growth-item">
-            <div class="s08-growth-pct">5<span class="pct">%</span></div>
+          <div class="s08-growth-plot">
+            <div class="s08-growth-num total">5<span class="pct">%</span></div>
+            <div class="s08-growth-num peak">13<span class="pct">%</span></div>
+            <div class="s08-growth-num base">3<span class="pct">%</span></div>
           </div>
-          <div class="s08-growth-item peak">
-            <div class="s08-growth-pct">13<span class="pct">%</span></div>
-          </div>
-          <div class="s08-growth-item">
-            <div class="s08-growth-pct">3<span class="pct">%</span></div>
-          </div>
+          <div class="s08-growth-legendspace"></div>
         </div>
       </div>
 
@@ -6805,7 +7020,7 @@ section#listening .meta-row .meta-value {
           <div class="s09-cat-name">Hạ tầng số</div>
           <ul class="s09-cat-list">
             <li>Số hóa quy trình chuỗi cung ứng</li>
-            <li>Số hóa thanh toán (vd. firm banking)</li>
+            <li>Số hóa thanh toán<br>(vd. firm banking)</li>
             <li>Hóa đơn thuế điện tử</li>
           </ul>
         </div>
@@ -6818,8 +7033,8 @@ section#listening .meta-row .meta-value {
           </div>
           <div class="s09-cat-name">Phân tích số</div>
           <ul class="s09-cat-list">
-            <li>Dữ liệu giao dịch được khơi mở nhờ số hóa</li>
-            <li>Năng lực phân tích trên nền big data và AI</li>
+            <li>Tận dụng dữ liệu giao dịch thông qua số hóa</li>
+            <li>Năng lực phân tích trên nền Big Data/AI</li>
           </ul>
         </div>
         <div class="s09-cat">
@@ -6859,15 +7074,15 @@ section#listening .meta-row .meta-value {
 
       <div class="s09-outcomes reveal">
         <div class="s09-outcome-eyebrow">Giá trị khơi mở</div>
-        <h3 class="s09-outcome-title">Mở rộng tiềm năng SCF, từ đầu đến cuối.</h3>
+        <h3 class="s09-outcome-title">Mở rộng tiềm năng SCF.</h3>
         <ul class="s09-outcome-list">
           <li class="s09-outcome-item">
             <span class="s09-outcome-bullet"></span>
-            <div>Tích hợp với hệ thống ERP của anchor để truy cập trực tiếp dữ liệu giao dịch chuỗi cung ứng</div>
+            <div>Tích hợp với hệ thống ERP của anchor để truy cập<br>dữ liệu giao dịch chuỗi cung ứng</div>
           </li>
           <li class="s09-outcome-item">
             <span class="s09-outcome-bullet"></span>
-            <div>Tài trợ kịp thời nhờ rút ngắn thời gian xác thực và phê duyệt hóa đơn</div>
+            <div>Tài trợ kịp thời nhờ rút ngắn thời gian xác thực<br>và phê duyệt hóa đơn</div>
           </li>
           <li class="s09-outcome-item">
             <span class="s09-outcome-bullet"></span>
@@ -6879,7 +7094,7 @@ section#listening .meta-row .meta-value {
           </li>
           <li class="s09-outcome-item">
             <span class="s09-outcome-bullet"></span>
-            <div>Sự xuất hiện của các fintech SCF với mô hình kinh doanh đa dạng</div>
+            <div>Sự xuất hiện của các fintech trong lĩnh vực SCF<br>với mô hình kinh doanh đa dạng</div>
           </li>
         </ul>
       </div>
@@ -6915,7 +7130,11 @@ section#listening .meta-row .meta-value {
             <div class="s10-bar-label">Ấn Độ</div>
           </div>
         </div>
-        <div class="s10-bars-axis">Số liệu từng quốc gia được tính theo tỷ trọng GDP của quốc gia so với số liệu toàn cầu. "Phần còn lại ĐNÁ" gồm Thái Lan, Malaysia và Philippines. Nguồn: IFC, phân tích của Fin2B.</div>
+        <div class="s10-bars-axis">
+          <div class="s10-foot-item"><span class="s10-foot-num">1.</span><span>Số liệu từng quốc gia được tính theo tỷ trọng GDP của quốc gia so với số liệu toàn cầu.</span></div>
+          <div class="s10-foot-item"><span class="s10-foot-num">2.</span><span>"Phần còn lại ĐNÁ" gồm Thái Lan, Malaysia và Philippines.</span></div>
+          <div class="s10-foot-src">Nguồn: IFC, phân tích của Fin2B.</div>
+        </div>
       </div>
 
       <div class="s10-reasons-wrap">
@@ -6923,19 +7142,19 @@ section#listening .meta-row .meta-value {
         <div class="s10-reasons reveal-stagger">
           <div class="s10-reason">
             <div class="s10-reason-num">01</div>
-            <div class="s10-reason-text"><strong>Dịch chuyển cơ sở sản xuất</strong> — sản xuất toàn cầu về điện tử, ô tô và bán dẫn đang dịch chuyển vào khu vực.</div>
+            <div class="s10-reason-text"><strong>Dịch chuyển cơ sở sản xuất</strong>Sản xuất toàn cầu về điện tử, ô tô và bán dẫn đang dịch chuyển vào khu vực.</div>
           </div>
           <div class="s10-reason">
             <div class="s10-reason-num">02</div>
-            <div class="s10-reason-text"><strong>Tăng trưởng bán lẻ và xây dựng do nội lực</strong> trên nền tăng trưởng GDP cao và đô thị hóa.</div>
+            <div class="s10-reason-text"><strong>Tăng trưởng bán lẻ &amp; xây dựng trong nước</strong>Trên nền tăng trưởng GDP cao và đô thị hóa.</div>
           </div>
           <div class="s10-reason">
             <div class="s10-reason-num">03</div>
-            <div class="s10-reason-text"><strong>Nhu cầu cấp thiết hỗ trợ tài chính cho SME</strong> — vừa là nhà cung cấp cho các anchor toàn cầu, vừa là động lực việc làm địa phương.</div>
+            <div class="s10-reason-text"><strong>Nhu cầu hỗ trợ tài chính cho SME</strong>Vừa là nhà cung cấp cho các anchor toàn cầu, vừa là động lực việc làm địa phương.</div>
           </div>
           <div class="s10-reason">
             <div class="s10-reason-num">04</div>
-            <div class="s10-reason-text"><strong>Hiện diện mạnh của doanh nghiệp Hàn Quốc</strong> — các tập đoàn và định chế tài chính đã hoạt động tại chỗ với vai trò anchor sẵn có.</div>
+            <div class="s10-reason-text"><strong>Hiện diện mạnh của doanh nghiệp Hàn Quốc</strong>Các tập đoàn và định chế tài chính đã hoạt động tại chỗ với vai trò anchor sẵn có.</div>
           </div>
         </div>
       </div>
@@ -6950,10 +7169,38 @@ section#listening .meta-row .meta-value {
       <span class="eyebrow">15 — Nền tảng SCF trên nền SaaS</span>
       <h2 class="h-section">Thâm nhập thành công Đông Nam Á <span class="accent">bằng nền tảng SCF</span> trên nền SaaS.</h2>
     </div>
-    <div class="s11-figure reveal">
-      <img src="assets/diagram_1.png"
-           alt="Nền tảng SCF Toàn cầu trên nền SaaS của Fin2B — thị trường ba bên kết nối doanh nghiệp lớn uy tín tín dụng (Sản xuất, Bán lẻ, Xây dựng) với SME (Nhà cung cấp, Đại lý) và các định chế tài chính. Các phân hệ: Đăng ký chuỗi cung ứng, Ủy quyền doanh nghiệp, Quản lý điều khoản tài trợ, Quản lý khoản phải thu/hóa đơn, Quản lý khoản vay/thanh toán."
-           loading="lazy">
+    <div class="s11-grid reveal">
+      <div class="s11-figure">
+        <img src="assets/diagram_1.png"
+             alt="Nền tảng SCF Toàn cầu trên nền SaaS của Fin2B — thị trường ba bên kết nối doanh nghiệp lớn uy tín tín dụng (Sản xuất, Bán lẻ, Xây dựng) với SME (Nhà cung cấp, Đại lý) và các định chế tài chính. Các phân hệ: Đăng ký chuỗi cung ứng, Ủy quyền doanh nghiệp, Quản lý điều khoản tài trợ, Quản lý khoản phải thu/hóa đơn, Quản lý khoản vay/thanh toán."
+             loading="lazy">
+      </div>
+      <div class="s11-flow">
+        <span class="s11-flow-eyebrow">Cách nền tảng vận hành</span>
+        <ol class="s11-steps">
+          <li class="s11-step">
+            <span class="s11-step-num">01</span>
+            <div class="s11-step-body">
+              <strong>Doanh nghiệp anchor</strong>
+              <p>cung cấp thông tin về đối tác và các khoản phải thu / hóa đơn.</p>
+            </div>
+          </li>
+          <li class="s11-step">
+            <span class="s11-step-num">02</span>
+            <div class="s11-step-body">
+              <strong>Doanh nghiệp đối tác</strong>
+              <p>nộp đề nghị vay vốn tới các định chế tài chính.</p>
+            </div>
+          </li>
+          <li class="s11-step">
+            <span class="s11-step-num">03</span>
+            <div class="s11-step-body">
+              <strong>Định chế tài chính</strong>
+              <p>tiếp nhận và xử lý đề nghị vay trên nền tảng, sau đó giải ngân qua hệ thống nội bộ.</p>
+            </div>
+          </li>
+        </ol>
+      </div>
     </div>
   </div>
 </section>
@@ -6965,10 +7212,20 @@ section#listening .meta-row .meta-value {
       <span class="eyebrow">15 — Nền tảng SCF trên nền SaaS</span>
       <h2 class="h-section">Thâm nhập thành công Đông Nam Á <span class="accent">bằng nền tảng SCF</span> trên nền SaaS.</h2>
     </div>
-    <div class="s11b-figure reveal">
-      <img src="assets/diagram_2.png"
-           alt="Kiến trúc Nền tảng SCF Fin2B — Dịch vụ Web (giao diện Bên mua/Nhà cung cấp/Hội sở/Chi nhánh) + Lõi SCF Fin2B (Hợp đồng/Khoản phải thu/Khoản vay/Xác thực) kết nối với hệ thống nội bộ của định chế tài chính (Kênh + Core banking gồm Sổ cái khách hàng, Sổ cái khoản vay, Ứng dụng) qua các luồng Thông tin khách hàng, Thông tin tín dụng, Thông tin khoản vay, Thông tin giao dịch và Xác thực (A-OTP)."
-           loading="lazy">
+    <div class="s11b-stack reveal">
+      <div class="s11b-figure">
+        <img src="assets/diagram_2.png"
+             alt="Kiến trúc Nền tảng SCF Fin2B — Dịch vụ Web (giao diện Bên mua/Nhà cung cấp/Hội sở/Chi nhánh) + Lõi SCF Fin2B (Hợp đồng/Khoản phải thu/Khoản vay/Xác thực) kết nối với hệ thống nội bộ của định chế tài chính (Kênh + Core banking gồm Sổ cái khách hàng, Sổ cái khoản vay, Ứng dụng) qua các luồng Thông tin khách hàng, Thông tin tín dụng, Thông tin khoản vay, Thông tin giao dịch và Xác thực (A-OTP)."
+             loading="lazy">
+      </div>
+      <div class="s11b-revenue">
+        <span class="s11b-revenue-eyebrow">Mô hình doanh thu</span>
+        <p class="s11b-revenue-body">Cung cấp giải pháp SCF cho các định chế tài chính và thu <em>phí sử dụng theo tỷ lệ thuận với hiệu quả cho vay</em>.</p>
+        <span class="s11b-revenue-tag">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 17l6-6 4 4 7-7"/><path d="M14 8h7v7"/></svg>
+          Mô hình doanh thu SaaS
+        </span>
+      </div>
     </div>
   </div>
 </section>
@@ -6982,11 +7239,13 @@ section#listening .meta-row .meta-value {
     </div>
     <div class="s12-matrix reveal">
       <!-- Column headers -->
+      <div class="s12-corner"></div>
       <div class="s12-col-head">Ngân hàng</div>
       <div class="s12-col-head">Anchor</div>
       <div class="s12-col-head">Đối tác <span class="sub">(nhà cung cấp / đại lý)</span></div>
 
       <!-- ============ Row 1: HQ ============ -->
+      <div class="s12-row-label">H/Q</div>
       <!-- Bank · HQ : Admin -->
       <div class="s12-cell">
         <div class="s12-role">
@@ -7082,6 +7341,7 @@ section#listening .meta-row .meta-value {
       </div>
 
       <!-- ============ Row 2: Branch ============ -->
+      <div class="s12-row-label">Branch</div>
       <!-- Bank · Branch : Authorizer + Operator -->
       <div class="s12-cell">
         <div class="s12-role">
@@ -7152,10 +7412,13 @@ section#listening .meta-row .meta-value {
         </div>
       </div>
 
+      <!-- Partners · Branch : not applicable -->
+      <div class="s12-empty-cell" aria-label="No branch hierarchy for partners"></div>
+
     </div>
     <div class="s12-optbar reveal">
       <span class="s12-optbar-mark"></span>
-      <div class="s12-optbar-text"><strong>Tùy chọn</strong> — các vai trò khoanh nét đứt có thể được Quản trị / Người phê duyệt ủy quyền. Vai trò chi nhánh không áp dụng cho đối tác.</div>
+      <div class="s12-optbar-text"><strong>Tùy chọn</strong> — các vai trò khoanh nét đứt có thể được Quản trị / Người phê duyệt ủy quyền.</div>
     </div>
   </div>
 </section>
@@ -7185,87 +7448,60 @@ section#listening .meta-row .meta-value {
     </div>
     <div class="s14-grid reveal-stagger">
       <div class="s14-card">
-        <div class="s14-icon">
-          <!-- lucide: cable -->
-          <svg viewBox="0 0 24 24">
-            <path d="M4 9a2 2 0 0 1-2-2V5h6v2a2 2 0 0 1-2 2Z"/>
-            <path d="M3 5V3"/>
-            <path d="M7 5V3"/>
-            <path d="M19 15V6.5a3.5 3.5 0 0 0-7 0v11a3.5 3.5 0 0 1-7 0V9"/>
-            <path d="M17 21v-2"/>
-            <path d="M21 21v-2"/>
-            <path d="M22 19h-6v-2a2 2 0 0 1 2-2h2a2 2 0 0 1 2 2Z"/>
-          </svg>
+        <div class="s14-name">Nhất quán thông tin<br>qua kết nối API</div>
+        <div class="s14-visual">
+          <img src="assets/Information-Consistency-based-on-API-Connection.png" alt="Fin2B connected to bank core system via API" loading="lazy">
         </div>
-        <div class="s14-name">Nhất quán thông tin qua kết nối API</div>
-        <div class="s14-desc">Trao đổi dữ liệu thời gian thực giữa Fin2B và hệ thống core của ngân hàng, loại bỏ sai lệch đối soát.</div>
       </div>
 
       <div class="s14-card">
-        <div class="s14-icon">
-          <!-- lucide: arrow-left-right -->
-          <svg viewBox="0 0 24 24">
-            <path d="M8 3 4 7l4 4"/>
-            <path d="M4 7h16"/>
-            <path d="m16 21 4-4-4-4"/>
-            <path d="M20 17H4"/>
-          </svg>
+        <div class="s14-name">Phân tách nhiệm vụ<br>theo phê duyệt 2 cấp</div>
+        <div class="s14-visual">
+          <img src="assets/Segregation-of-Duty-based-on-2-tiered-Authorization.png" alt="Operator and Authorizer roles" loading="lazy">
         </div>
-        <div class="s14-name">Phân tách nhiệm vụ — phê duyệt 2 cấp</div>
-        <div class="s14-desc">Tác nghiệp viên khởi tạo, người phê duyệt xác nhận. Phản ánh đúng cấu trúc kiểm soát của mọi ngân hàng chịu sự quản lý giám sát.</div>
       </div>
 
       <div class="s14-card">
-        <div class="s14-icon">
-          <!-- lucide: layout-grid -->
-          <svg viewBox="0 0 24 24">
-            <rect width="7" height="7" x="3" y="3" rx="1"/>
-            <rect width="7" height="7" x="14" y="3" rx="1"/>
-            <rect width="7" height="7" x="14" y="14" rx="1"/>
-            <rect width="7" height="7" x="3" y="14" rx="1"/>
-          </svg>
+        <div class="s14-name">Quản lý chéo<br>giữa anchor &amp; đối tác</div>
+        <div class="s14-visual">
+          <img src="assets/Cross-management.png" alt="Anchor to partners cross-management" loading="lazy">
         </div>
-        <div class="s14-name">Quản lý chéo giữa anchor và đối tác</div>
-        <div class="s14-desc">Anchor thấy đối tác đang tài trợ gì; đối tác thấy anchor đã xác nhận gì. Cùng minh bạch, cùng trách nhiệm.</div>
       </div>
 
       <div class="s14-card">
-        <div class="s14-icon">
-          <!-- lucide: check-check -->
-          <svg viewBox="0 0 24 24">
-            <path d="M18 6 7 17l-5-5"/>
-            <path d="m22 10-7.5 7.5L13 16"/>
-          </svg>
+        <div class="s14-name">Áp dụng logic kiểm tra<br>để bảo đảm dữ liệu chính xác</div>
+        <div class="s14-visual">
+          <img src="assets/Validation Logic.png" alt="Validation result UI" loading="lazy">
         </div>
-        <div class="s14-name">Logic kiểm tra bảo đảm dữ liệu chính xác</div>
-        <div class="s14-desc">Số hóa đơn, số tiền, ngày và thông tin tài khoản được kiểm tra ngay khi nộp — lỗi được phát hiện trước khi đến bước quyết định tín dụng.</div>
       </div>
 
       <div class="s14-card">
-        <div class="s14-icon">
-          <!-- lucide: file-signature -->
-          <svg viewBox="0 0 24 24">
-            <path d="M20 19.5v.5a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h8.5L20 7.5"/>
-            <polyline points="14 2 14 8 20 8"/>
-            <path d="M10.42 12.61a2.1 2.1 0 1 1 2.97 2.97L7.95 21 4 22l.99-3.95Z"/>
+        <div class="s14-name">Chữ ký số / hồ sơ điện tử<br>cho vận hành phi giấy tờ</div>
+        <div class="s14-visual">
+          <svg class="s14-pictogram" viewBox="0 0 100 100" aria-hidden="true">
+            <!-- Document with folded corner -->
+            <path d="M22 12 L66 12 L80 26 L80 88 L22 88 Z"/>
+            <path d="M66 12 L66 26 L80 26"/>
+            <!-- Header text lines -->
+            <line x1="32" y1="34" x2="70" y2="34"/>
+            <line x1="32" y1="42" x2="62" y2="42"/>
+            <line x1="32" y1="50" x2="70" y2="50"/>
+            <!-- Signature label line -->
+            <line x1="32" y1="68" x2="70" y2="68"/>
+            <!-- Signature flourish -->
+            <path class="accent" d="M34 64 q3 -5 7 -1 q3 3 7 -3 q3 -2 6 2 q2 3 5 -1" stroke-width="1.8"/>
+            <!-- Seal -->
+            <circle class="accent" cx="64" cy="80" r="9"/>
+            <path class="accent" d="M59 80 L63 84 L70 76" stroke-width="2"/>
           </svg>
         </div>
-        <div class="s14-name">Chữ ký số &amp; hồ sơ điện tử</div>
-        <div class="s14-desc">Vận hành phi giấy tờ từ đầu đến cuối. Hợp đồng, hồ sơ, phê duyệt và xác nhận đều được ký và lưu trên nền tảng.</div>
       </div>
 
       <div class="s14-card">
-        <div class="s14-icon">
-          <!-- lucide: bell-ring -->
-          <svg viewBox="0 0 24 24">
-            <path d="M6 8a6 6 0 0 1 12 0c0 7 3 9 3 9H3s3-2 3-9"/>
-            <path d="M10.3 21a1.94 1.94 0 0 0 3.4 0"/>
-            <path d="M4 2C2.8 3.7 2 5.7 2 8"/>
-            <path d="M22 8c0-2.3-.8-4.3-2-6"/>
-          </svg>
+        <div class="s14-name">Thông báo tự động<br>để phản hồi kịp thời</div>
+        <div class="s14-visual">
+          <img src="assets/Automatic Notif.png" alt="Email and app notifications" loading="lazy">
         </div>
-        <div class="s14-name">Thông báo tự động để phản hồi kịp thời</div>
-        <div class="s14-desc">Mỗi bước đều kích hoạt thông báo email / ứng dụng đến đúng vai trò — rút ngắn độ trễ từ hóa đơn đến giải ngân.</div>
       </div>
     </div>
   </div>
@@ -7276,40 +7512,37 @@ section#listening .meta-row .meta-value {
   <div class="section-wrap">
     <div class="section-head reveal">
       <span class="eyebrow">19 — Giá trị mang lại</span>
-      <h2 class="h-section">SaaS giải quyết chi phí cấu trúc của việc <span class="accent">tự xây dựng SCF</span>.</h2>
+      <h2 class="h-section">Giá trị của dịch vụ nền tảng SCF đối với <span class="accent">các tổ chức tài chính</span>.</h2>
     </div>
     <div class="s15-grid reveal-stagger">
       <div class="s15-pain-block">
-        <span class="s15-block-eyebrow">Khi không có nền tảng — những khó khăn thường gặp</span>
-        <div class="s15-block-title">Bốn loại chi phí cấu trúc khi tự xây dựng SCF nội bộ.</div>
-        <ul class="s15-list">
-          <li class="s15-item">
-            <span class="s15-pain-icon">
-              <!-- lucide: alert-triangle -->
-              <svg viewBox="0 0 24 24"><path d="m21.73 18-8-14a2 2 0 0 0-3.48 0l-8 14A2 2 0 0 0 4 21h16a2 2 0 0 0 1.73-3Z"/><line x1="12" x2="12" y1="9" y2="13"/><line x1="12" x2="12.01" y1="17" y2="17"/></svg>
+        <div class="s15-block-title">Những khó khăn thường gặp khi tự xây dựng SCF<br>mà không có nền tảng.</div>
+        <div class="s15-reasons">
+          <div class="s15-reason">
+            <span class="s15-reason-icon">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m21.73 18-8-14a2 2 0 0 0-3.48 0l-8 14A2 2 0 0 0 4 21h16a2 2 0 0 0 1.73-3Z"/><line x1="12" x2="12" y1="9" y2="13"/><line x1="12" x2="12.01" y1="17" y2="17"/></svg>
             </span>
-            <div><strong>Chi phí giao dịch cao</strong><br>do xử lý thủ công hóa đơn và hồ sơ.</div>
-          </li>
-          <li class="s15-item">
-            <span class="s15-pain-icon">
-              <!-- lucide: alert-triangle -->
-              <svg viewBox="0 0 24 24"><path d="m21.73 18-8-14a2 2 0 0 0-3.48 0l-8 14A2 2 0 0 0 4 21h16a2 2 0 0 0 1.73-3Z"/><line x1="12" x2="12" y1="9" y2="13"/><line x1="12" x2="12.01" y1="17" y2="17"/></svg>
+            <div class="s15-reason-text"><strong>Chi phí giao dịch cao do xử lý thủ công</strong></div>
+          </div>
+          <div class="s15-reason">
+            <span class="s15-reason-icon">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m21.73 18-8-14a2 2 0 0 0-3.48 0l-8 14A2 2 0 0 0 4 21h16a2 2 0 0 0 1.73-3Z"/><line x1="12" x2="12" y1="9" y2="13"/><line x1="12" x2="12.01" y1="17" y2="17"/></svg>
             </span>
-            <div><strong>Thiếu chuyên môn và bí quyết</strong><br>về cấu trúc sản phẩm SCF và thông lệ quản trị rủi ro.</div>
-          </li>
-          <li class="s15-item">
-            <span class="s15-pain-icon">
-              <svg viewBox="0 0 24 24"><path d="m21.73 18-8-14a2 2 0 0 0-3.48 0l-8 14A2 2 0 0 0 4 21h16a2 2 0 0 0 1.73-3Z"/><line x1="12" x2="12" y1="9" y2="13"/><line x1="12" x2="12.01" y1="17" y2="17"/></svg>
+            <div class="s15-reason-text"><strong>Thiếu tự tin và bí quyết về SCF</strong></div>
+          </div>
+          <div class="s15-reason">
+            <span class="s15-reason-icon">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m21.73 18-8-14a2 2 0 0 0-3.48 0l-8 14A2 2 0 0 0 4 21h16a2 2 0 0 0 1.73-3Z"/><line x1="12" x2="12" y1="9" y2="13"/><line x1="12" x2="12.01" y1="17" y2="17"/></svg>
             </span>
-            <div><strong>Gánh nặng xây dựng và bảo trì lớn</strong><br>đối với hệ thống tự phát triển.</div>
-          </li>
-          <li class="s15-item">
-            <span class="s15-pain-icon">
-              <svg viewBox="0 0 24 24"><path d="m21.73 18-8-14a2 2 0 0 0-3.48 0l-8 14A2 2 0 0 0 4 21h16a2 2 0 0 0 1.73-3Z"/><line x1="12" x2="12" y1="9" y2="13"/><line x1="12" x2="12.01" y1="17" y2="17"/></svg>
+            <div class="s15-reason-text"><strong>Gánh nặng chi phí xây dựng và bảo trì lớn</strong></div>
+          </div>
+          <div class="s15-reason">
+            <span class="s15-reason-icon">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m21.73 18-8-14a2 2 0 0 0-3.48 0l-8 14A2 2 0 0 0 4 21h16a2 2 0 0 0 1.73-3Z"/><line x1="12" x2="12" y1="9" y2="13"/><line x1="12" x2="12.01" y1="17" y2="17"/></svg>
             </span>
-            <div><strong>Gánh nặng thu hút anchor ban đầu</strong><br>— phải xây dựng quan hệ anchor từ con số không.</div>
-          </li>
-        </ul>
+            <div class="s15-reason-text"><strong>Gánh nặng thu hút anchor ban đầu lớn</strong></div>
+          </div>
+        </div>
       </div>
       <div class="s15-gain-block s15-gain-block--pie">
         <div class="s15-pie-wrap">
@@ -7340,19 +7573,20 @@ section#listening .meta-row .meta-value {
           </div>
           <div class="s15-pie-cell tr">
             <svg viewBox="0 0 24 24" class="s15-pie-ico" aria-hidden="true">
-              <!-- lucide: trending-up -->
-              <polyline points="22 7 13.5 15.5 8.5 10.5 2 17"/>
-              <polyline points="16 7 22 7 22 13"/>
+              <!-- lucide: map-pin -->
+              <path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/>
+              <circle cx="12" cy="10" r="3"/>
             </svg>
             <p>Chia sẻ / lan tỏa các câu chuyện thành công điển hình tại thị trường địa phương</p>
           </div>
           <div class="s15-pie-cell bot">
             <svg viewBox="0 0 24 24" class="s15-pie-ico" aria-hidden="true">
-              <!-- lucide: users -->
-              <path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/>
-              <circle cx="9" cy="7" r="4"/>
-              <path d="M22 21v-2a4 4 0 0 0-3-3.87"/>
-              <path d="M16 3.13a4 4 0 0 1 0 7.75"/>
+              <!-- lucide: handshake -->
+              <path d="m11 17 2 2a1 1 0 1 0 3-3"/>
+              <path d="m14 14 2.5 2.5a1 1 0 1 0 3-3l-3.88-3.88a3 3 0 0 0-4.24 0l-.88.88a1 1 0 1 1-3-3l2.81-2.81a5.79 5.79 0 0 1 7.06-.87l.47.28a2 2 0 0 0 1.42.25L21 4"/>
+              <path d="m21 3 1 11h-2"/>
+              <path d="M3 3 2 14l6.5 6.5a1 1 0 1 0 3-3"/>
+              <path d="M3 4h8"/>
             </svg>
             <p>Phát triển chương trình cùng doanh nghiệp Hàn Quốc tại thị trường địa phương</p>
           </div>
@@ -7393,7 +7627,7 @@ section#listening .meta-row .meta-value {
 
       <div class="s16-sub">Độ linh hoạt với thị trường</div>
       <div class="s16-cell">
-        <span class="s16-dot warn"></span>
+        <span class="s16-dot neg"></span>
         <ul><li>Tùy biến hoàn toàn theo nhu cầu ngân hàng</li></ul>
       </div>
       <div class="s16-cell">
@@ -7564,23 +7798,64 @@ section#listening .meta-row .meta-value {
       </div>
       <div class="s18-row">
         <div class="s18-cell label">Anchor điển hình</div>
-        <div class="s18-cell vendor">Các <strong>nhà cung cấp cấp 1 của nhà sản xuất toàn cầu</strong>, hoặc nhà sản xuất / nhà bán lẻ lớn trong nước. Số lượng anchor tiềm năng khá lớn, nhưng quy mô khoản vay trên mỗi anchor tương đối nhỏ.</div>
-        <div class="s18-cell dealer">Các nhà sản xuất toàn cầu như <strong>Hyundai Motors</strong>, Samsung Electronics. Số lượng anchor tiềm năng hạn chế, nhưng quy mô khoản vay trên mỗi anchor rất lớn.</div>
+        <div class="s18-cell vendor">
+          <ul>
+            <li>Các <strong>nhà cung cấp cấp 1 của nhà sản xuất toàn cầu</strong>, hoặc nhà sản xuất / nhà bán lẻ lớn trong nước.</li>
+            <li>Số lượng anchor tiềm năng khá lớn, nhưng quy mô khoản vay trên mỗi anchor tương đối nhỏ.</li>
+          </ul>
+        </div>
+        <div class="s18-cell dealer">
+          <ul>
+            <li>Các nhà sản xuất toàn cầu như <strong>Hyundai Motors</strong>, Samsung Electronics.</li>
+            <li>Số lượng anchor tiềm năng hạn chế, nhưng quy mô khoản vay trên mỗi anchor rất lớn.</li>
+          </ul>
+        </div>
       </div>
       <div class="s18-row">
         <div class="s18-cell label">Đối tác điển hình</div>
-        <div class="s18-cell vendor">Các <strong>Nhà cung cấp cấp 2</strong> — hơn một nửa cùng quốc tịch và hoạt động quanh anchor. Nhà cung cấp của các nhà sản xuất / bán lẻ lớn trong nước.</div>
-        <div class="s18-cell dealer">Các <strong>nhà phân phối / đại lý địa phương</strong>, phân bố khắp cả nước, tập trung ở các thành phố lớn.</div>
+        <div class="s18-cell vendor">
+          <ul>
+            <li>Các <strong>Nhà cung cấp cấp 2</strong> — hơn một nửa cùng quốc tịch và hoạt động quanh anchor.</li>
+            <li>Nhà cung cấp của các nhà sản xuất / bán lẻ lớn trong nước.</li>
+          </ul>
+        </div>
+        <div class="s18-cell dealer">
+          <ul>
+            <li>Các <strong>nhà phân phối / đại lý địa phương</strong>, phân bố khắp cả nước, tập trung ở các thành phố lớn.</li>
+          </ul>
+        </div>
       </div>
       <div class="s18-row">
         <div class="s18-cell label">Rủi ro tín dụng</div>
-        <div class="s18-cell vendor">Dựa vào anchor có uy tín tín dụng — về bản chất đóng vai trò <strong>bên chịu trách nhiệm trả nợ</strong>. Đòi hỏi năng lực quản trị rủi ro đối với anchor dựa trên quan hệ sẵn có.</div>
-        <div class="s18-cell dealer">Dựa vào tín dụng hoặc tài sản bảo đảm của nhà phân phối, do anchor ít đứng ra bảo trợ tín dụng. Đòi hỏi <strong>năng lực quản trị rủi ro đối với nhà phân phối SME địa phương</strong>.</div>
+        <div class="s18-cell vendor">
+          <ul>
+            <li>Dựa vào anchor có uy tín tín dụng — về bản chất đóng vai trò <strong>bên chịu trách nhiệm trả nợ</strong>.</li>
+            <li>Đòi hỏi năng lực quản trị rủi ro đối với anchor dựa trên quan hệ sẵn có.</li>
+          </ul>
+        </div>
+        <div class="s18-cell dealer">
+          <ul>
+            <li>Dựa vào tín dụng hoặc tài sản bảo đảm của nhà phân phối, do anchor ít đứng ra bảo trợ tín dụng.</li>
+            <li>Đòi hỏi <strong>năng lực quản trị rủi ro đối với nhà phân phối SME địa phương</strong>.</li>
+          </ul>
+        </div>
       </div>
       <div class="s18-row">
         <div class="s18-cell label">Kinh doanh &amp; Tiếp thị</div>
-        <div class="s18-cell vendor">Khó thu hút anchor do <strong>động lực trực tiếp yếu</strong>. Vai trò chi nhánh then chốt trong việc thu hút anchor và nhà cung cấp của họ. Sự phối hợp giữa các chi nhánh mang tính quyết định.</div>
-        <div class="s18-cell dealer">Nhu cầu của anchor thường là động lực triển khai chương trình. <strong>Vai trò hội sở then chốt</strong> trong việc thu hút các nhà sản xuất toàn cầu làm anchor. Cần mạng lưới chi nhánh toàn quốc để phục vụ nhà phân phối và đại lý.</div>
+        <div class="s18-cell vendor">
+          <ul>
+            <li>Khó thu hút anchor do <strong>động lực trực tiếp yếu</strong>.</li>
+            <li>Vai trò chi nhánh then chốt trong việc thu hút anchor và nhà cung cấp của họ.</li>
+            <li>Sự phối hợp giữa các chi nhánh mang tính quyết định.</li>
+          </ul>
+        </div>
+        <div class="s18-cell dealer">
+          <ul>
+            <li>Nhu cầu của anchor thường là động lực triển khai chương trình.</li>
+            <li><strong>Vai trò hội sở then chốt</strong> trong việc thu hút các nhà sản xuất toàn cầu làm anchor.</li>
+            <li>Cần mạng lưới chi nhánh toàn quốc để phục vụ nhà phân phối và đại lý.</li>
+          </ul>
+        </div>
       </div>
     </div>
   </div>
@@ -7591,7 +7866,57 @@ section#listening .meta-row .meta-value {
   <div class="section-wrap">
     <div class="section-head reveal">
       <span class="eyebrow">23 — Dự án tham chiếu</span>
-      <h2 class="h-section">Dự án tham chiếu tại <span class="accent">3 thị trường</span>.</h2>
+      <h2 class="h-section">Tăng trưởng dư nợ nhanh chóng <span class="accent">kể từ nửa cuối 2022</span>.</h2>
+    </div>
+    <div class="s19-chart reveal s19-chart-hero">
+      <div class="s19-chart-head">
+        <div class="s19-chart-title">Nền tảng SCF toàn cầu Fin2B · Dư nợ cuối quý<span class="s19-chart-unit">Triệu USD</span></div>
+        <div class="s19-chart-badge">95% YoY · Q2 '24</div>
+      </div>
+      <svg viewBox="0 0 1200 280" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Dư nợ cuối quý tăng từ 1,3 triệu USD trong Q1 2022 lên ~50 triệu USD vào Q2 2024">
+        <defs><linearGradient id="s19grad" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="var(--bw-blue)" stop-opacity=".22"/><stop offset="1" stop-color="var(--bw-blue)" stop-opacity="0"/></linearGradient></defs>
+        <line class="s19-grid" x1="70" y1="240" x2="1140" y2="240"/>
+        <line class="s19-grid" x1="70" y1="169.3" x2="1140" y2="169.3"/>
+        <line class="s19-grid" x1="70" y1="98.7" x2="1140" y2="98.7"/>
+        <line class="s19-grid" x1="70" y1="28" x2="1140" y2="28"/>
+        <text class="s19-gridlabel" x="58" y="244">0</text>
+        <text class="s19-gridlabel" x="58" y="173">20</text>
+        <text class="s19-gridlabel" x="58" y="103">40</text>
+        <text class="s19-gridlabel" x="58" y="32">60</text>
+        <path class="s19-area" d="M70,240 L70,235.4 L188.9,236.1 L307.8,195.1 L426.7,164.0 L545.6,142.5 L664.4,150.3 L783.3,93.7 L902.2,63.3 L1021.1,57.3 L1140,64.8 L1140,240 Z"/>
+        <polyline class="s19-line" points="70,235.4 188.9,236.1 307.8,195.1 426.7,164.0 545.6,142.5 664.4,150.3 783.3,93.7 902.2,63.3 1021.1,57.3 1140,64.8"/>
+        <circle class="s19-dot" cx="70" cy="235.4" r="4.5"/>
+        <circle class="s19-dot" cx="188.9" cy="236.1" r="4.5"/>
+        <circle class="s19-dot" cx="307.8" cy="195.1" r="4.5"/>
+        <circle class="s19-dot" cx="426.7" cy="164.0" r="4.5"/>
+        <circle class="s19-dot" cx="545.6" cy="142.5" r="4.5"/>
+        <circle class="s19-dot" cx="664.4" cy="150.3" r="4.5"/>
+        <circle class="s19-dot" cx="783.3" cy="93.7" r="4.5"/>
+        <circle class="s19-dot" cx="902.2" cy="63.3" r="4.5"/>
+        <circle class="s19-dot" cx="1021.1" cy="57.3" r="4.5"/>
+        <circle class="s19-dot" cx="1140" cy="64.8" r="4.5"/>
+        <text class="s19-val" x="70" y="223.4">1,3</text>
+        <text class="s19-val" x="188.9" y="224.1">1,1</text>
+        <text class="s19-val" x="307.8" y="183.1">12,7</text>
+        <text class="s19-val" x="426.7" y="152.0">21,5</text>
+        <text class="s19-val" x="545.6" y="130.5">27,6</text>
+        <text class="s19-val" x="664.4" y="138.3">25,4</text>
+        <text class="s19-val" x="783.3" y="81.7">41,4</text>
+        <text class="s19-val" x="902.2" y="51.3">50,0</text>
+        <text class="s19-val" x="1021.1" y="45.3">51,7</text>
+        <text class="s19-val" x="1140" y="52.8">49,6</text>
+        <text class="s19-xlabel" x="70" y="262">Q1 '22</text>
+        <text class="s19-xlabel" x="188.9" y="262">Q2 '22</text>
+        <text class="s19-xlabel" x="307.8" y="262">Q3 '22</text>
+        <text class="s19-xlabel" x="426.7" y="262">Q4 '22</text>
+        <text class="s19-xlabel" x="545.6" y="262">Q1 '23</text>
+        <text class="s19-xlabel" x="664.4" y="262">Q2 '23</text>
+        <text class="s19-xlabel" x="783.3" y="262">Q3 '23</text>
+        <text class="s19-xlabel" x="902.2" y="262">Q4 '23</text>
+        <text class="s19-xlabel" x="1021.1" y="262">Q1 '24</text>
+        <text class="s19-xlabel" x="1140" y="262">Q2 '24</text>
+      </svg>
+      <div class="s19-chart-foot">Nguồn: dữ liệu nội bộ Fin2B</div>
     </div>
     <div class="s19-board reveal">
       <div class="s19-content">
@@ -7612,7 +7937,6 @@ section#listening .meta-row .meta-value {
             <div class="s19-kpi-note">Lũy kế đến nay (xấp xỉ)</div>
           </div>
         </div>
-
         <div class="s19-market-list">
           <div class="s19-market-row">
             <div class="s19-country">Việt Nam</div>
@@ -7624,7 +7948,6 @@ section#listening .meta-row .meta-value {
                 <span class="s19-logo-chip"><img src="assets/reference/hdbank.png" alt="HDBank"></span>
                 <span class="s19-logo-chip"><img src="assets/reference/viettin.jpg" alt="VietTin"></span>
               </div>
-              <div class="s19-row-text"><strong>5 định chế tài chính</strong> đang sử dụng dịch vụ nền tảng SCF của Fin2B.</div>
             </div>
           </div>
           <div class="s19-market-row">
@@ -7633,7 +7956,6 @@ section#listening .meta-row .meta-value {
               <div class="s19-logos">
                 <span class="s19-logo-chip wide"><img src="assets/reference/kb.png" alt="KB"></span>
               </div>
-              <div class="s19-row-text"><strong>Chương trình liên kết với KB</strong> để mở rộng SCF tại địa phương.</div>
             </div>
           </div>
           <div class="s19-market-row">
@@ -7642,14 +7964,8 @@ section#listening .meta-row .meta-value {
               <div class="s19-logos">
                 <span class="s19-logo-chip wide"><img src="assets/reference/kb.png" alt="KB"></span>
               </div>
-              <div class="s19-row-text"><strong>Chương trình liên kết với KB</strong> đã sẵn sàng cho việc thâm nhập thị trường Ấn Độ.</div>
             </div>
           </div>
-        </div>
-
-        <div class="s19-impact">
-          <div class="s19-impact-mark">Tăng trưởng</div>
-          <div class="s19-impact-text">Dư nợ tăng 95% so với cùng kỳ trong quý 2/2024</div>
         </div>
       </div>
     </div>
@@ -7811,8 +8127,18 @@ section#listening .meta-row .meta-value {
       <div class="s22-cell head api">Kết nối API</div>
 
       <div class="s22-cell label">Định nghĩa</div>
-      <div class="s22-cell alone">Sử dụng nền tảng SCF của Fin2B để xử lý <strong>toàn bộ quy trình tài trợ chuỗi cung ứng</strong>. Trao đổi dữ liệu với hệ thống core banking thực hiện qua <strong>nhập liệu thủ công hoặc tải tệp</strong>.</div>
-      <div class="s22-cell api">Trao đổi dữ liệu <strong>thời gian thực qua API</strong> kết nối với hệ thống core banking. Tận dụng tối đa dữ liệu trong core banking để bảo đảm nhất quán.</div>
+      <div class="s22-cell alone">
+        <ul>
+          <li>Sử dụng nền tảng SCF của Fin2B để xử lý <strong>toàn bộ quy trình tài trợ chuỗi cung ứng</strong>.</li>
+          <li>Trao đổi dữ liệu với hệ thống core banking thực hiện qua <strong>nhập liệu thủ công hoặc tải tệp</strong>.</li>
+        </ul>
+      </div>
+      <div class="s22-cell api">
+        <ul>
+          <li>Trao đổi dữ liệu <strong>thời gian thực qua API</strong> kết nối với hệ thống core banking.</li>
+          <li>Tận dụng tối đa dữ liệu trong core banking để bảo đảm nhất quán.</li>
+        </ul>
+      </div>
 
       <div class="s22-cell label">Ưu &amp; nhược điểm</div>
       <div class="s22-cell alone">
@@ -7844,8 +8170,17 @@ section#listening .meta-row .meta-value {
       </div>
 
       <div class="s22-cell label">Triển khai</div>
-      <div class="s22-cell alone">Cấu hình môi trường nền tảng theo thông lệ của ngân hàng, sẵn sàng vận hành SCF.</div>
-      <div class="s22-cell api">Thống nhất <strong>phạm vi API và tiến độ</strong> với bộ phận IT ngân hàng dựa trên API chuẩn. Phối hợp thực hiện và kiểm thử — thường mất 1–3 tháng.</div>
+      <div class="s22-cell alone">
+        <ul>
+          <li>Cấu hình môi trường nền tảng theo thông lệ của ngân hàng, sẵn sàng vận hành SCF.</li>
+        </ul>
+      </div>
+      <div class="s22-cell api">
+        <ul>
+          <li>Thống nhất <strong>phạm vi API và tiến độ</strong> với bộ phận IT ngân hàng dựa trên API chuẩn.</li>
+          <li>Phối hợp thực hiện và kiểm thử — thường mất 1–3 tháng.</li>
+        </ul>
+      </div>
     </div>
   </div>
 </section>
@@ -7905,6 +8240,10 @@ section#listening .meta-row .meta-value {
     </div>
 
     <div class="s24-matrix reveal">
+      <!-- Category bands (behind cells) -->
+      <div class="s24-band onb"></div>
+      <div class="s24-band cust"></div>
+      <div class="s24-band mly"></div>
       <!-- Headers (row 1) -->
       <div class="s24-h phase1">Giai đoạn I: Standalone</div>
       <div class="s24-h phase2">Giai đoạn II: Kết nối API</div>
@@ -8044,7 +8383,7 @@ section#listening .meta-row .meta-value {
     function step(now){
       const t = Math.min(1, (now - start)/duration);
       const eased = 1 - Math.pow(1-t, 3);
-      el.textContent = Math.round(target * eased).toLocaleString();
+      el.textContent = Math.round(target * eased).toLocaleString('vi-VN');
       if(t < 1) requestAnimationFrame(step);
     }
     requestAnimationFrame(step);
@@ -8083,7 +8422,7 @@ section#listening .meta-row .meta-value {
 
   function fitSlide(section){
     if(window.innerWidth < 901) return;
-    const wrap = section.querySelector('.section-wrap, .hero-inner');
+    const wrap = section.querySelector('.section-wrap, .hero-inner, .s01-inner');
     if(!wrap) return;
     wrap.style.transform = '';
     wrap.style.transformOrigin = 'center center';
